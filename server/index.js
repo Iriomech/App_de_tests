@@ -18,6 +18,8 @@ const TOPIC_NAMES = {
   documentacion: 'Documentación y puntos',
   auxilios: 'Primeros auxilios',
   medioambiente: 'Medio ambiente y conducción eficiente',
+  mecanica: 'Mecánica y mantenimiento',
+  transporte: 'Transporte, carga y usuarios vulnerables',
 };
 
 // Barajado Fisher-Yates (uniforme).

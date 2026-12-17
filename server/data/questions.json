@@ -1,106 +1,3122 @@
 [
-{"id":1,"topic":"senales","question":"Una señal triangular con el borde rojo y un fondo blanco, ¿qué tipo de señal es?","options":["De prohibición","De peligro","De obligación"],"correct":1,"explanation":"Las señales triangulares con borde rojo son de peligro: advierten de un riesgo próximo."},
-{"id":2,"topic":"senales","question":"Ante una señal de STOP, ¿qué debe hacer?","options":["Detenerse siempre y ceder el paso","Reducir la velocidad y pasar si no viene nadie","Detenerse solo si hay peatones"],"correct":0,"explanation":"El STOP obliga a detenerse siempre, aunque la vía parezca libre, y ceder el paso."},
-{"id":3,"topic":"senales","question":"Una señal circular azul con una flecha blanca hacia la derecha indica…","options":["Dirección prohibida a la derecha","Sentido obligatorio hacia la derecha","Giro recomendado"],"correct":1,"explanation":"Las señales circulares azules son de obligación: hay que seguir la dirección indicada."},
-{"id":4,"topic":"senales","question":"La señal de ceda el paso tiene forma…","options":["Circular","Octogonal","Triangular invertida"],"correct":2,"explanation":"El ceda el paso es un triángulo invertido con borde rojo."},
-{"id":5,"topic":"senales","question":"Una línea continua en el centro de la calzada significa que…","options":["No se puede cruzar ni pisar, salvo excepciones justificadas","Se puede cruzar para adelantar si hay visibilidad","Solo separa sentidos en autovía"],"correct":0,"explanation":"La línea continua no debe cruzarse ni pisarse, salvo casos excepcionales como esquivar un obstáculo."},
-{"id":6,"topic":"senales","question":"Si un agente de tráfico levanta el brazo verticalmente, ¿qué indica?","options":["Que puede pasar con precaución","Detención para todos los usuarios que se acerquen","Que debe girar a la derecha"],"correct":1,"explanation":"Brazo levantado verticalmente: detención obligatoria para quienes se aproximen."},
-{"id":7,"topic":"senales","question":"¿Qué prevalece entre una señal vertical y una marca vial que se contradicen?","options":["La marca vial","La señal vertical","La que sea más reciente"],"correct":1,"explanation":"El orden de prioridad es: agentes, señalización circunstancial, semáforos, señales verticales y marcas viales."},
-{"id":8,"topic":"senales","question":"Un semáforo en ámbar fijo, ¿qué obliga a hacer?","options":["Acelerar para pasar antes de que se ponga rojo","Detenerse, salvo que no pueda hacerlo con seguridad","Pasar siempre con precaución"],"correct":1,"explanation":"El ámbar fijo equivale a rojo: hay que detenerse si se puede hacer en condiciones de seguridad."},
-{"id":9,"topic":"senales","question":"La señal circular con borde rojo y fondo blanco sin ningún símbolo indica…","options":["Circulación prohibida","Entrada prohibida","Fin de prohibiciones"],"correct":0,"explanation":"Es la señal de circulación prohibida: ningún vehículo puede pasar."},
-{"id":10,"topic":"senales","question":"Una señal rectangular azul con una «P» blanca indica…","options":["Paso de peatones","Estacionamiento permitido","Parada de autobús"],"correct":1,"explanation":"Las señales rectangulares azules son de indicación; la P señala un lugar de estacionamiento."},
-{"id":11,"topic":"velocidad","question":"En una calle de plataforma única (acera y calzada al mismo nivel), la velocidad máxima es…","options":["20 km/h","30 km/h","50 km/h"],"correct":0,"explanation":"En vías de plataforma única el límite genérico es 20 km/h."},
-{"id":12,"topic":"velocidad","question":"En una calle urbana de un único carril por sentido, la velocidad máxima genérica es…","options":["30 km/h","40 km/h","50 km/h"],"correct":0,"explanation":"Un carril por sentido en poblado: 30 km/h, salvo señalización distinta."},
-{"id":13,"topic":"velocidad","question":"En una avenida urbana con dos o más carriles por sentido, el límite genérico es…","options":["30 km/h","50 km/h","60 km/h"],"correct":1,"explanation":"Con dos o más carriles por sentido en poblado, el límite genérico es 50 km/h."},
-{"id":14,"topic":"velocidad","question":"La velocidad máxima genérica para un turismo en autovía es…","options":["100 km/h","110 km/h","120 km/h"],"correct":2,"explanation":"En autopista y autovía, los turismos pueden circular hasta 120 km/h."},
-{"id":15,"topic":"velocidad","question":"En una carretera convencional, un turismo puede circular como máximo a…","options":["80 km/h","90 km/h","100 km/h"],"correct":1,"explanation":"El límite genérico en carretera convencional para turismos es 90 km/h."},
-{"id":16,"topic":"velocidad","question":"La velocidad mínima genérica en autovía para un turismo es…","options":["40 km/h","50 km/h","60 km/h"],"correct":2,"explanation":"En autopista y autovía no se puede circular por debajo de 60 km/h sin causa justificada."},
-{"id":17,"topic":"velocidad","question":"Al adelantar en una carretera convencional, ¿puede superar el límite de 90 km/h?","options":["Sí, hasta 110 km/h","No, ya no está permitido superarlo","Sí, si el adelantado va muy despacio"],"correct":1,"explanation":"Desde 2022 no se permite superar el límite para adelantar en vías convencionales."},
-{"id":18,"topic":"velocidad","question":"La distancia de seguridad debe permitir…","options":["Detenerse sin colisionar si el de delante frena bruscamente","Ver la matrícula del vehículo de delante","Adelantar en cualquier momento"],"correct":0,"explanation":"Hay que dejar espacio suficiente para detenerse sin chocar ante una frenada brusca."},
-{"id":19,"topic":"velocidad","question":"En un túnel, la distancia mínima de seguridad para un turismo es de…","options":["50 metros","100 metros","150 metros"],"correct":1,"explanation":"En túneles y pasos inferiores, los turismos deben mantener al menos 100 metros (50 si no se adelanta en algunos casos señalizados)."},
-{"id":20,"topic":"velocidad","question":"Si la visibilidad es inferior a 50 metros por niebla, la velocidad máxima en autovía es…","options":["60 km/h","80 km/h","100 km/h"],"correct":0,"explanation":"Con visibilidad muy reducida hay que adaptar la velocidad; en autovía el límite baja a 60 km/h en esas condiciones."}
-,
-{"id":21,"topic":"prioridad","question":"En una intersección sin señalizar, ¿quién tiene prioridad?","options":["El que llega primero","El que viene por la derecha","El vehículo más grande"],"correct":1,"explanation":"Sin señalización, se cede el paso a los vehículos que se aproximan por la derecha."},
-{"id":22,"topic":"prioridad","question":"Al incorporarse a una autovía por un carril de aceleración, ¿quién tiene prioridad?","options":["El que se incorpora","Los que ya circulan por la autovía","El que vaya más rápido"],"correct":1,"explanation":"Quien se incorpora debe ceder el paso a los vehículos que ya circulan por la vía principal."},
-{"id":23,"topic":"prioridad","question":"¿Está permitido adelantar por la derecha?","options":["Nunca","Sí, si el vehículo de delante va a girar a la izquierda y hay espacio","Solo en autovía"],"correct":1,"explanation":"Se puede adelantar por la derecha cuando el de delante indica giro a la izquierda y queda espacio suficiente, entre otros casos."},
-{"id":24,"topic":"prioridad","question":"Antes de adelantar en una vía de doble sentido debe comprobar que…","options":["No viene ningún vehículo en sentido contrario a distancia peligrosa","El vehículo adelantado le hace señales","Hay arcén suficiente"],"correct":0,"explanation":"Hay que asegurarse de que el carril contrario está libre en una distancia que permita completar la maniobra."},
-{"id":25,"topic":"prioridad","question":"En una glorieta, ¿quién tiene prioridad?","options":["El que entra","El que ya circula dentro","El que viene por la derecha"],"correct":1,"explanation":"En las glorietas tienen prioridad los vehículos que ya circulan por su interior."},
-{"id":26,"topic":"prioridad","question":"Un vehículo de emergencia con señales acústicas y luminosas se acerca por detrás. Debe…","options":["Seguir a su velocidad","Facilitarle el paso apartándose si es necesario","Frenar bruscamente en el carril"],"correct":1,"explanation":"Hay que facilitar el paso a los vehículos prioritarios, apartándose o deteniéndose si hace falta, sin crear peligro."},
-{"id":27,"topic":"prioridad","question":"Al salir de un garaje a la calle, ¿quién tiene prioridad?","options":["El que sale del garaje","Los peatones y vehículos que circulan por la calle","Nadie, se pasa por orden de llegada"],"correct":1,"explanation":"Quien se incorpora desde un inmueble debe ceder el paso a peatones y vehículos de la vía."},
-{"id":28,"topic":"prioridad","question":"¿Cuándo está prohibido adelantar?","options":["En curvas y cambios de rasante sin visibilidad suficiente","En rectas largas","De noche en autovía"],"correct":0,"explanation":"No se puede adelantar donde la visibilidad no permite completar la maniobra con seguridad."},
-{"id":29,"topic":"prioridad","question":"Un peatón está cruzando por un paso de peatones sin semáforo. Debe…","options":["Pasar despacio por detrás","Detenerse y cederle el paso","Tocar el claxon para que se apure"],"correct":1,"explanation":"En los pasos de peatones hay que ceder el paso y detenerse si es necesario."},
-{"id":30,"topic":"prioridad","question":"En un estrechamiento sin señalizar donde no caben dos vehículos, ¿quién pasa primero?","options":["El que haya entrado primero en el estrechamiento","El turismo frente al camión","El que toque antes el claxon"],"correct":0,"explanation":"Sin señalización, tiene preferencia quien haya entrado primero; si hay duda, el vehículo de mayor dificultad de maniobra."},
-{"id":31,"topic":"alcohol","question":"La tasa máxima de alcohol en aire espirado para un conductor general es…","options":["0,25 mg/l","0,5 mg/l","0,15 mg/l"],"correct":0,"explanation":"La tasa general es 0,5 g/l en sangre, equivalente a 0,25 mg/l en aire espirado."},
-{"id":32,"topic":"alcohol","question":"Un conductor novel (primeros 2 años) no puede superar…","options":["0,5 g/l en sangre","0,3 g/l en sangre","0,8 g/l en sangre"],"correct":1,"explanation":"Los noveles tienen una tasa máxima de 0,3 g/l en sangre (0,15 mg/l en aire espirado) durante dos años."},
-{"id":33,"topic":"alcohol","question":"¿Qué efecto tiene el alcohol sobre la conducción?","options":["Mejora los reflejos","Reduce el campo visual y aumenta el tiempo de reacción","Solo afecta de noche"],"correct":1,"explanation":"El alcohol disminuye la percepción, estrecha el campo visual y retrasa las reacciones."},
-{"id":34,"topic":"alcohol","question":"Usar el móvil sujetándolo con la mano mientras conduce supone…","options":["Una multa leve sin puntos","La pérdida de 6 puntos","Solo una advertencia"],"correct":1,"explanation":"Utilizar el teléfono móvil con la mano al volante detrae 6 puntos del permiso."},
-{"id":35,"topic":"alcohol","question":"¿Está permitido conducir con auriculares conectados al móvil?","options":["Sí, si es solo uno","No, está prohibido","Solo en ciudad"],"correct":1,"explanation":"Está prohibido conducir usando auriculares o cascos conectados a aparatos de sonido."},
-{"id":36,"topic":"alcohol","question":"Si un agente le somete a una prueba de drogas y da positivo, ¿qué ocurre?","options":["Nada si se encuentra bien","Sanción y pérdida de 6 puntos","Solo una multa económica"],"correct":1,"explanation":"Conducir con presencia de drogas en el organismo conlleva sanción y detracción de 6 puntos."},
-{"id":37,"topic":"alcohol","question":"La fatiga al volante provoca…","options":["Mayor atención","Microsueños y errores de trayectoria","Solo cansancio visual"],"correct":1,"explanation":"La fatiga reduce la atención y puede provocar microsueños de gran peligro."},
-{"id":38,"topic":"alcohol","question":"¿Cada cuánto se recomienda parar a descansar en un viaje largo?","options":["Cada 4 horas","Cada 2 horas o 200 km","Solo al repostar"],"correct":1,"explanation":"Se recomienda descansar cada 2 horas o unos 200 km para combatir la fatiga."},
-{"id":39,"topic":"alcohol","question":"Negarse a someterse a las pruebas de alcoholemia…","options":["Es un derecho sin consecuencias","Es un delito","Solo implica una multa leve"],"correct":1,"explanation":"La negativa a someterse a las pruebas de detección es un delito contra la seguridad vial."},
-{"id":40,"topic":"alcohol","question":"Algunos medicamentos pueden…","options":["Mejorar la conducción","Producir somnolencia y afectar a la capacidad de conducir","Solo afectar si se toman con alcohol"],"correct":1,"explanation":"Hay fármacos que causan somnolencia; hay que leer el prospecto y consultar si se va a conducir."}
-,
-{"id":41,"topic":"seguridad","question":"El cinturón de seguridad es obligatorio…","options":["Solo en carretera","En todos los asientos y en cualquier vía","Solo para el conductor"],"correct":1,"explanation":"Todos los ocupantes deben usar cinturón en cualquier vía, también en ciudad y en asientos traseros."},
-{"id":42,"topic":"seguridad","question":"Un menor de 135 cm de estatura debe viajar…","options":["En el asiento delantero con cinturón","Con un sistema de retención infantil adecuado, normalmente detrás","En brazos de un adulto"],"correct":1,"explanation":"Los menores de 135 cm deben usar un sistema de retención homologado a su talla y peso."},
-{"id":43,"topic":"seguridad","question":"El reposacabezas debe colocarse…","options":["Lo más bajo posible","A la altura de la cabeza, con su parte superior a la altura de los ojos o por encima","No importa su posición"],"correct":1,"explanation":"Bien regulado, el reposacabezas protege el cuello en caso de alcance trasero."},
-{"id":44,"topic":"seguridad","question":"El airbag sustituye al cinturón de seguridad.","options":["Verdadero","Falso, son complementarios","Solo en ciudad"],"correct":1,"explanation":"El airbag es un complemento; sin cinturón puede incluso causar lesiones graves."},
-{"id":45,"topic":"seguridad","question":"¿Qué presión deben llevar los neumáticos?","options":["La máxima que indica el neumático","La recomendada por el fabricante del vehículo","Da igual si se revisa una vez al año"],"correct":1,"explanation":"Hay que seguir la presión indicada por el fabricante, revisándola en frío periódicamente."},
-{"id":46,"topic":"seguridad","question":"La profundidad mínima legal del dibujo del neumático es…","options":["1,6 mm","3 mm","0,8 mm"],"correct":0,"explanation":"Por debajo de 1,6 mm de profundidad el neumático es ilegal y peligroso, sobre todo con lluvia."},
-{"id":47,"topic":"seguridad","question":"Si se enciende el testigo rojo del aceite en marcha, debe…","options":["Seguir hasta llegar a destino","Detenerse en lugar seguro y apagar el motor","Acelerar para que se apague"],"correct":1,"explanation":"La falta de presión de aceite puede destruir el motor: hay que parar cuanto antes con seguridad."},
-{"id":48,"topic":"seguridad","question":"Ante una avería en carretera, la señal V-16…","options":["Sustituye a los triángulos y se coloca en el techo","Solo sirve de noche","Se coloca 50 metros detrás"],"correct":0,"explanation":"La luz V-16 conectada es obligatoria desde 2026 y se coloca en la parte más alta del vehículo sin bajar de él."},
-{"id":49,"topic":"seguridad","question":"En caso de aquaplaning, lo correcto es…","options":["Frenar fuerte","Soltar el acelerador y mantener firme la dirección","Girar el volante bruscamente"],"correct":1,"explanation":"Ante el aquaplaning no hay que frenar ni girar bruscamente; se levanta el pie del acelerador."},
-{"id":50,"topic":"seguridad","question":"El chaleco reflectante debe llevarse…","options":["En el maletero","Al alcance del conductor, dentro del habitáculo","No es obligatorio llevarlo"],"correct":1,"explanation":"Hay que ponérselo antes de bajar del vehículo, por lo que debe estar en el habitáculo."},
-{"id":51,"topic":"alumbrado","question":"La luz de cruce (corta) es obligatoria…","options":["Solo de noche en carretera","Entre la puesta y la salida del sol, y en túneles","Solo con lluvia"],"correct":1,"explanation":"De noche, en túneles y con visibilidad reducida hay que llevar encendida la luz de cruce."},
-{"id":52,"topic":"alumbrado","question":"La luz de largo alcance (larga) no debe usarse…","options":["En autovía","Cuando pueda deslumbrar a otros usuarios","Fuera de poblado"],"correct":1,"explanation":"Hay que cambiar a cruce al cruzarse con otros vehículos o seguir a uno de cerca."},
-{"id":53,"topic":"alumbrado","question":"La luz antiniebla trasera solo debe encenderse…","options":["Con lluvia ligera","Con niebla espesa, lluvia muy intensa o nevada fuerte","Siempre de noche"],"correct":1,"explanation":"La antiniebla trasera deslumbra; solo se usa con visibilidad muy reducida."},
-{"id":54,"topic":"alumbrado","question":"¿Cuándo es obligatorio llevar las luces de cruce de día?","options":["Nunca","En túneles y carriles reversibles o de sentido contrario al habitual","Solo en invierno"],"correct":1,"explanation":"En túneles, carriles reversibles y con condiciones adversas hay que llevar la luz de cruce también de día."},
-{"id":55,"topic":"alumbrado","question":"Al circular de noche por una vía urbana bien iluminada debe llevar…","options":["La luz larga","La luz de cruce","Solo la de posición"],"correct":1,"explanation":"En poblado de noche se circula con luz de cruce; la larga está prohibida en vías urbanas iluminadas."},
-{"id":56,"topic":"alumbrado","question":"Si se funde una bombilla de cruce de noche, debe…","options":["Seguir con la otra sin más","Repararla cuanto antes y extremar la precaución","Usar la antiniebla trasera"],"correct":1,"explanation":"Circular con el alumbrado deficiente es sancionable y peligroso; hay que repararlo lo antes posible."},
-{"id":57,"topic":"alumbrado","question":"Las luces de posición sirven para…","options":["Iluminar la calzada","Hacer visible el vehículo cuando está parado o estacionado de noche","Sustituir a las de cruce en marcha"],"correct":1,"explanation":"La luz de posición señala la presencia y anchura del vehículo, no ilumina la vía."},
-{"id":58,"topic":"alumbrado","question":"Con lluvia intensa durante el día debe encender…","options":["Solo las de posición","La luz de cruce","Ninguna, es de día"],"correct":1,"explanation":"Con lluvia, niebla o nieve que reduzcan la visibilidad hay que usar la luz de cruce."},
-{"id":59,"topic":"alumbrado","question":"El alumbrado de la matrícula debe funcionar…","options":["Solo en la ITV","Siempre que se usen las luces de posición o cruce","No es obligatorio"],"correct":1,"explanation":"La placa trasera debe estar iluminada y legible de noche."},
-{"id":60,"topic":"alumbrado","question":"Al adelantar de noche fuera de poblado, puede usar la luz larga…","options":["Nunca","Si no deslumbra al vehículo adelantado ni a los de sentido contrario","Solo al terminar la maniobra"],"correct":1,"explanation":"Se puede usar la larga si no se deslumbra a nadie; hay que volver a cruce al acercarse al adelantado."}
-,
-{"id":61,"topic":"estacionamiento","question":"Está prohibido estacionar…","options":["En una calle ancha","En pasos de peatones y sus proximidades","Junto a un bordillo pintado de blanco"],"correct":1,"explanation":"No se puede estacionar en pasos de peatones ni donde se impida su visibilidad o uso."},
-{"id":62,"topic":"estacionamiento","question":"La diferencia entre parada y estacionamiento es que la parada…","options":["Dura menos de dos minutos y el conductor no abandona el vehículo","Es siempre gratuita","Solo se hace en doble fila"],"correct":0,"explanation":"La parada es una inmovilización inferior a dos minutos sin que el conductor abandone el puesto."},
-{"id":63,"topic":"estacionamiento","question":"Al estacionar en una pendiente descendente, conviene…","options":["Dejar el freno de mano sin poner","Girar las ruedas hacia el bordillo y poner el freno de estacionamiento","Dejar el coche en punto muerto sin freno"],"correct":1,"explanation":"En pendiente hay que asegurar el vehículo con el freno y orientando las ruedas hacia el bordillo."},
-{"id":64,"topic":"estacionamiento","question":"¿Se puede estacionar en doble fila?","options":["Sí, con los intermitentes","No, está prohibido","Solo de noche"],"correct":1,"explanation":"El estacionamiento en doble fila está prohibido; los intermitentes no lo legalizan."},
-{"id":65,"topic":"estacionamiento","question":"Al abrir la puerta para bajar del coche debe…","options":["Abrirla de golpe si no se oye nada","Comprobar que no viene ningún vehículo o ciclista","Solo mirar si es de noche"],"correct":1,"explanation":"Hay que asegurarse de no poner en peligro a otros usuarios, especialmente ciclistas y motoristas."},
-{"id":66,"topic":"estacionamiento","question":"En una vía urbana de doble sentido sin señalización, se estaciona…","options":["En cualquier lado","En el lado derecho en el sentido de la marcha","En el centro"],"correct":1,"explanation":"Como norma, el estacionamiento se realiza en el lado derecho en el sentido de la marcha."},
-{"id":67,"topic":"estacionamiento","question":"Está prohibido parar y estacionar…","options":["En curvas y cambios de rasante con visibilidad reducida","En calles residenciales","Frente a un parque"],"correct":0,"explanation":"Donde la visibilidad es reducida, parar o estacionar crea un grave peligro."},
-{"id":68,"topic":"estacionamiento","question":"Las plazas reservadas para personas con movilidad reducida…","options":["Pueden usarse si es solo un momento","Solo pueden usarlas vehículos con la tarjeta correspondiente","Son para cualquier vehículo de noche"],"correct":1,"explanation":"Usarlas sin autorización es una infracción grave y una falta de respeto."},
-{"id":69,"topic":"estacionamiento","question":"Al estacionar de noche en una vía insuficientemente iluminada fuera de poblado debe…","options":["Dejar las luces de posición encendidas","Apagar todas las luces","Dejar la luz larga puesta"],"correct":0,"explanation":"El vehículo estacionado debe quedar señalizado con las luces de posición si no hay iluminación suficiente."},
-{"id":70,"topic":"estacionamiento","question":"Antes de iniciar la marcha desde un estacionamiento debe…","options":["Salir sin señalizar si no viene nadie","Señalizar la maniobra y comprobar los espejos y el ángulo muerto","Tocar el claxon"],"correct":1,"explanation":"Toda maniobra debe señalizarse con antelación y realizarse sin peligro para los demás."},
-{"id":71,"topic":"documentacion","question":"El permiso de conducir B tiene una vigencia general de…","options":["5 años","10 años hasta los 65, y 5 a partir de esa edad","Es para toda la vida"],"correct":1,"explanation":"El permiso B se renueva cada 10 años hasta los 65 y cada 5 años después."},
-{"id":72,"topic":"documentacion","question":"¿Cuántos puntos tiene inicialmente un conductor novel?","options":["12","8","15"],"correct":1,"explanation":"Al obtener el permiso se empieza con 8 puntos; a los dos años sin infracciones se pasa a 12."},
-{"id":73,"topic":"documentacion","question":"El saldo máximo de puntos que se puede alcanzar es…","options":["12","15","20"],"correct":1,"explanation":"Con años sin infracciones se puede llegar a un máximo de 15 puntos."},
-{"id":74,"topic":"documentacion","question":"Con el permiso B puede conducir turismos de hasta…","options":["3.500 kg de MMA y 9 plazas incluido el conductor","5.000 kg","Solo 5 plazas"],"correct":0,"explanation":"El B autoriza vehículos de hasta 3.500 kg y 9 plazas incluido el conductor."},
-{"id":75,"topic":"documentacion","question":"Un turismo nuevo debe pasar su primera ITV a los…","options":["2 años","4 años","6 años"],"correct":1,"explanation":"La primera ITV de un turismo es a los 4 años; luego cada 2 hasta los 10, y después anual."},
-{"id":76,"topic":"documentacion","question":"Circular sin el seguro obligatorio en vigor supone…","options":["Solo una advertencia","Sanción económica y posible inmovilización del vehículo","Pérdida automática del permiso"],"correct":1,"explanation":"El seguro de responsabilidad civil es obligatorio; circular sin él conlleva multa e inmovilización."},
-{"id":77,"topic":"documentacion","question":"Si pierde todos los puntos, para recuperar el permiso debe…","options":["Esperar un mes","Realizar un curso de sensibilización y superar una prueba teórica","Pagar una tasa"],"correct":1,"explanation":"Tras la pérdida de vigencia hay que hacer el curso de recuperación y aprobar el examen teórico."},
-{"id":78,"topic":"documentacion","question":"La documentación que debe llevar en el vehículo incluye…","options":["Solo el permiso de conducir","Permiso de conducir, permiso de circulación y tarjeta de ITV","La factura de compra"],"correct":1,"explanation":"Son obligatorios el permiso de conducir, el de circulación y la tarjeta de inspección técnica."},
-{"id":79,"topic":"documentacion","question":"¿Puede conducir con el permiso caducado si ya ha pedido cita para renovarlo?","options":["Sí, durante un mes","No, conducir con el permiso caducado es sancionable","Solo en ciudad"],"correct":1,"explanation":"Hay que renovar antes de que caduque; circular con él vencido conlleva sanción."},
-{"id":80,"topic":"documentacion","question":"No llevar puesto el cinturón de seguridad supone la pérdida de…","options":["2 puntos","4 puntos","6 puntos"],"correct":1,"explanation":"No usar el cinturón, el casco o los sistemas de retención infantil detrae 4 puntos."}
-,
-{"id":81,"topic":"auxilios","question":"Ante un accidente, el orden correcto de actuación es…","options":["Socorrer, proteger y avisar","Proteger, avisar y socorrer (PAS)","Avisar, socorrer y proteger"],"correct":1,"explanation":"La conducta PAS: primero Proteger la zona, después Avisar al 112 y por último Socorrer."},
-{"id":82,"topic":"auxilios","question":"El número de emergencias en toda Europa es…","options":["091","112","061"],"correct":1,"explanation":"El 112 es el teléfono único de emergencias en la Unión Europea."},
-{"id":83,"topic":"auxilios","question":"A un herido inconsciente que respira debe colocarlo…","options":["Boca arriba con las piernas elevadas","En posición lateral de seguridad","Sentado"],"correct":1,"explanation":"La posición lateral de seguridad mantiene la vía aérea libre y evita la aspiración."},
-{"id":84,"topic":"auxilios","question":"Ante una hemorragia externa abundante, lo primero es…","options":["Aplicar un torniquete","Comprimir directamente la herida con un apósito limpio","Darle agua al herido"],"correct":1,"explanation":"La compresión directa sobre la herida es la primera medida para detener una hemorragia."},
-{"id":85,"topic":"auxilios","question":"¿Debe sacar a un herido de un vehículo accidentado?","options":["Siempre, cuanto antes","Solo si hay peligro inminente, como un incendio","Nunca, aunque arda el coche"],"correct":1,"explanation":"Mover a un herido puede agravar lesiones medulares; solo se hace si su vida corre peligro inmediato."},
-{"id":86,"topic":"auxilios","question":"Si una persona no respira y no tiene pulso, debe…","options":["Esperar a la ambulancia sin tocarla","Iniciar la reanimación cardiopulmonar (RCP)","Darle palmadas en la espalda"],"correct":1,"explanation":"Ante una parada cardiorrespiratoria hay que iniciar compresiones torácicas de inmediato y pedir un desfibrilador."},
-{"id":87,"topic":"auxilios","question":"A un herido con quemaduras debe…","options":["Aplicarle pomada o hielo directamente","Enfriar la zona con agua y cubrirla con un paño limpio","Retirar la ropa pegada a la quemadura"],"correct":1,"explanation":"Se enfría con agua corriente y se cubre sin retirar tejidos adheridos ni aplicar productos."},
-{"id":88,"topic":"auxilios","question":"Si presencia un accidente con heridos y no se detiene a ayudar…","options":["No pasa nada si tiene prisa","Puede incurrir en un delito de omisión del deber de socorro","Solo es falta si es de noche"],"correct":1,"explanation":"No socorrer pudiendo hacerlo sin riesgo es un delito."},
-{"id":89,"topic":"auxilios","question":"Al avisar al 112 debe indicar…","options":["Solo que ha habido un accidente","Lugar exacto, número de heridos y su estado aparente","Su nombre y poco más"],"correct":1,"explanation":"Dar la localización precisa y el estado de los heridos agiliza la llegada de la ayuda."},
-{"id":90,"topic":"auxilios","question":"A un motorista accidentado, el casco…","options":["Se le quita siempre","No se le quita salvo que no respire y sea necesario para reanimarlo","Se le quita para que respire mejor"],"correct":1,"explanation":"Retirar el casco puede agravar una lesión cervical; solo se hace si es imprescindible para la RCP."},
-{"id":91,"topic":"medioambiente","question":"Para ahorrar combustible conviene…","options":["Circular con las ventanillas bajadas en autovía","Mantener una velocidad uniforme y anticiparse al tráfico","Acelerar y frenar con frecuencia"],"correct":1,"explanation":"La conducción suave y anticipada reduce notablemente el consumo y las emisiones."},
-{"id":92,"topic":"medioambiente","question":"Circular con la presión de los neumáticos baja…","options":["Reduce el consumo","Aumenta el consumo y el desgaste","No afecta a nada"],"correct":1,"explanation":"Una presión insuficiente aumenta la resistencia a la rodadura, el consumo y el riesgo de reventón."},
-{"id":93,"topic":"medioambiente","question":"El uso del aire acondicionado…","options":["No afecta al consumo","Aumenta el consumo de combustible","Reduce las emisiones"],"correct":1,"explanation":"El climatizador exige energía del motor y eleva el consumo, sobre todo en ciudad."},
-{"id":94,"topic":"medioambiente","question":"Al arrancar un motor moderno de gasolina o diésel debe…","options":["Dejarlo calentar varios minutos parado","Iniciar la marcha suavemente sin esperar","Acelerar en vacío para que caliente antes"],"correct":1,"explanation":"Los motores actuales no necesitan calentarse al ralentí; se arranca y se circula con suavidad."},
-{"id":95,"topic":"medioambiente","question":"Llevar una baca o cofre en el techo sin usar…","options":["Mejora la aerodinámica","Aumenta el consumo por la resistencia al aire","No tiene ningún efecto"],"correct":1,"explanation":"Todo elemento exterior aumenta la resistencia aerodinámica y el consumo; hay que retirarlo si no se usa."},
-{"id":96,"topic":"medioambiente","question":"Cambiar a una marcha más larga cuanto antes, sin forzar el motor…","options":["Aumenta el consumo","Reduce el consumo y el ruido","Daña siempre el motor"],"correct":1,"explanation":"Circular en marchas largas a bajas revoluciones ahorra combustible en conducción eficiente."},
-{"id":97,"topic":"medioambiente","question":"En una bajada prolongada, para ahorrar combustible conviene…","options":["Bajar en punto muerto","Bajar con una marcha engranada y sin acelerar","Apagar el motor"],"correct":1,"explanation":"Con una marcha engranada y sin acelerar, el consumo es prácticamente nulo y se retiene el vehículo."},
-{"id":98,"topic":"medioambiente","question":"El exceso de peso en el vehículo…","options":["Reduce el consumo","Aumenta el consumo y alarga la distancia de frenado","Solo afecta a la suspensión"],"correct":1,"explanation":"Transportar peso innecesario eleva el consumo y empeora la frenada y la estabilidad."},
-{"id":99,"topic":"medioambiente","question":"Las etiquetas ambientales de la DGT sirven para…","options":["Decorar el parabrisas","Identificar el nivel de emisiones y aplicar restricciones de circulación","Sustituir a la ITV"],"correct":1,"explanation":"Las etiquetas 0, ECO, C y B clasifican los vehículos según sus emisiones para las zonas de bajas emisiones."},
-{"id":100,"topic":"medioambiente","question":"Planificar la ruta antes de salir ayuda a…","options":["Consumir más","Evitar atascos, ahorrar tiempo y combustible","Llegar siempre antes aunque haya tráfico"],"correct":1,"explanation":"Elegir el itinerario y la hora adecuados reduce consumo, emisiones y estrés."}
+ {
+  "id": 1,
+  "topic": "senales",
+  "question": "Una señal triangular con el borde rojo y un fondo blanco, ¿qué tipo de señal es?",
+  "options": [
+   "De prohibición",
+   "De peligro",
+   "De obligación"
+  ],
+  "correct": 1,
+  "explanation": "Las señales triangulares con borde rojo son de peligro: advierten de un riesgo próximo."
+ },
+ {
+  "id": 2,
+  "topic": "senales",
+  "question": "Ante una señal de STOP, ¿qué debe hacer?",
+  "options": [
+   "Detenerse siempre y ceder el paso",
+   "Reducir la velocidad y pasar si no viene nadie",
+   "Detenerse solo si hay peatones"
+  ],
+  "correct": 0,
+  "explanation": "El STOP obliga a detenerse siempre, aunque la vía parezca libre, y ceder el paso."
+ },
+ {
+  "id": 3,
+  "topic": "senales",
+  "question": "Una señal circular azul con una flecha blanca hacia la derecha indica…",
+  "options": [
+   "Dirección prohibida a la derecha",
+   "Sentido obligatorio hacia la derecha",
+   "Giro recomendado"
+  ],
+  "correct": 1,
+  "explanation": "Las señales circulares azules son de obligación: hay que seguir la dirección indicada."
+ },
+ {
+  "id": 4,
+  "topic": "senales",
+  "question": "La señal de ceda el paso tiene forma…",
+  "options": [
+   "Circular",
+   "Octogonal",
+   "Triangular invertida"
+  ],
+  "correct": 2,
+  "explanation": "El ceda el paso es un triángulo invertido con borde rojo."
+ },
+ {
+  "id": 5,
+  "topic": "senales",
+  "question": "Una línea continua en el centro de la calzada significa que…",
+  "options": [
+   "No se puede cruzar ni pisar, salvo excepciones justificadas",
+   "Se puede cruzar para adelantar si hay visibilidad",
+   "Solo separa sentidos en autovía"
+  ],
+  "correct": 0,
+  "explanation": "La línea continua no debe cruzarse ni pisarse, salvo casos excepcionales como esquivar un obstáculo."
+ },
+ {
+  "id": 6,
+  "topic": "senales",
+  "question": "Si un agente de tráfico levanta el brazo verticalmente, ¿qué indica?",
+  "options": [
+   "Que puede pasar con precaución",
+   "Detención para todos los usuarios que se acerquen",
+   "Que debe girar a la derecha"
+  ],
+  "correct": 1,
+  "explanation": "Brazo levantado verticalmente: detención obligatoria para quienes se aproximen."
+ },
+ {
+  "id": 7,
+  "topic": "senales",
+  "question": "¿Qué prevalece entre una señal vertical y una marca vial que se contradicen?",
+  "options": [
+   "La marca vial",
+   "La señal vertical",
+   "La que sea más reciente"
+  ],
+  "correct": 1,
+  "explanation": "El orden de prioridad es: agentes, señalización circunstancial, semáforos, señales verticales y marcas viales."
+ },
+ {
+  "id": 8,
+  "topic": "senales",
+  "question": "Un semáforo en ámbar fijo, ¿qué obliga a hacer?",
+  "options": [
+   "Acelerar para pasar antes de que se ponga rojo",
+   "Detenerse, salvo que no pueda hacerlo con seguridad",
+   "Pasar siempre con precaución"
+  ],
+  "correct": 1,
+  "explanation": "El ámbar fijo equivale a rojo: hay que detenerse si se puede hacer en condiciones de seguridad."
+ },
+ {
+  "id": 9,
+  "topic": "senales",
+  "question": "La señal circular con borde rojo y fondo blanco sin ningún símbolo indica…",
+  "options": [
+   "Circulación prohibida",
+   "Entrada prohibida",
+   "Fin de prohibiciones"
+  ],
+  "correct": 0,
+  "explanation": "Es la señal de circulación prohibida: ningún vehículo puede pasar."
+ },
+ {
+  "id": 10,
+  "topic": "senales",
+  "question": "Una señal rectangular azul con una «P» blanca indica…",
+  "options": [
+   "Paso de peatones",
+   "Estacionamiento permitido",
+   "Parada de autobús"
+  ],
+  "correct": 1,
+  "explanation": "Las señales rectangulares azules son de indicación; la P señala un lugar de estacionamiento."
+ },
+ {
+  "id": 11,
+  "topic": "velocidad",
+  "question": "En una calle de plataforma única (acera y calzada al mismo nivel), la velocidad máxima es…",
+  "options": [
+   "20 km/h",
+   "30 km/h",
+   "50 km/h"
+  ],
+  "correct": 0,
+  "explanation": "En vías de plataforma única el límite genérico es 20 km/h."
+ },
+ {
+  "id": 12,
+  "topic": "velocidad",
+  "question": "En una calle urbana de un único carril por sentido, la velocidad máxima genérica es…",
+  "options": [
+   "30 km/h",
+   "40 km/h",
+   "50 km/h"
+  ],
+  "correct": 0,
+  "explanation": "Un carril por sentido en poblado: 30 km/h, salvo señalización distinta."
+ },
+ {
+  "id": 13,
+  "topic": "velocidad",
+  "question": "En una avenida urbana con dos o más carriles por sentido, el límite genérico es…",
+  "options": [
+   "30 km/h",
+   "50 km/h",
+   "60 km/h"
+  ],
+  "correct": 1,
+  "explanation": "Con dos o más carriles por sentido en poblado, el límite genérico es 50 km/h."
+ },
+ {
+  "id": 14,
+  "topic": "velocidad",
+  "question": "La velocidad máxima genérica para un turismo en autovía es…",
+  "options": [
+   "100 km/h",
+   "110 km/h",
+   "120 km/h"
+  ],
+  "correct": 2,
+  "explanation": "En autopista y autovía, los turismos pueden circular hasta 120 km/h."
+ },
+ {
+  "id": 15,
+  "topic": "velocidad",
+  "question": "En una carretera convencional, un turismo puede circular como máximo a…",
+  "options": [
+   "80 km/h",
+   "90 km/h",
+   "100 km/h"
+  ],
+  "correct": 1,
+  "explanation": "El límite genérico en carretera convencional para turismos es 90 km/h."
+ },
+ {
+  "id": 16,
+  "topic": "velocidad",
+  "question": "La velocidad mínima genérica en autovía para un turismo es…",
+  "options": [
+   "40 km/h",
+   "50 km/h",
+   "60 km/h"
+  ],
+  "correct": 2,
+  "explanation": "En autopista y autovía no se puede circular por debajo de 60 km/h sin causa justificada."
+ },
+ {
+  "id": 17,
+  "topic": "velocidad",
+  "question": "Al adelantar en una carretera convencional, ¿puede superar el límite de 90 km/h?",
+  "options": [
+   "Sí, hasta 110 km/h",
+   "No, ya no está permitido superarlo",
+   "Sí, si el adelantado va muy despacio"
+  ],
+  "correct": 1,
+  "explanation": "Desde 2022 no se permite superar el límite para adelantar en vías convencionales."
+ },
+ {
+  "id": 18,
+  "topic": "velocidad",
+  "question": "La distancia de seguridad debe permitir…",
+  "options": [
+   "Detenerse sin colisionar si el de delante frena bruscamente",
+   "Ver la matrícula del vehículo de delante",
+   "Adelantar en cualquier momento"
+  ],
+  "correct": 0,
+  "explanation": "Hay que dejar espacio suficiente para detenerse sin chocar ante una frenada brusca."
+ },
+ {
+  "id": 19,
+  "topic": "velocidad",
+  "question": "En un túnel, la distancia mínima de seguridad para un turismo es de…",
+  "options": [
+   "50 metros",
+   "100 metros",
+   "150 metros"
+  ],
+  "correct": 1,
+  "explanation": "En túneles y pasos inferiores, los turismos deben mantener al menos 100 metros (50 si no se adelanta en algunos casos señalizados)."
+ },
+ {
+  "id": 20,
+  "topic": "velocidad",
+  "question": "Si la visibilidad es inferior a 50 metros por niebla, la velocidad máxima en autovía es…",
+  "options": [
+   "60 km/h",
+   "80 km/h",
+   "100 km/h"
+  ],
+  "correct": 0,
+  "explanation": "Con visibilidad muy reducida hay que adaptar la velocidad; en autovía el límite baja a 60 km/h en esas condiciones."
+ },
+ {
+  "id": 21,
+  "topic": "prioridad",
+  "question": "En una intersección sin señalizar, ¿quién tiene prioridad?",
+  "options": [
+   "El que llega primero",
+   "El que viene por la derecha",
+   "El vehículo más grande"
+  ],
+  "correct": 1,
+  "explanation": "Sin señalización, se cede el paso a los vehículos que se aproximan por la derecha."
+ },
+ {
+  "id": 22,
+  "topic": "prioridad",
+  "question": "Al incorporarse a una autovía por un carril de aceleración, ¿quién tiene prioridad?",
+  "options": [
+   "El que se incorpora",
+   "Los que ya circulan por la autovía",
+   "El que vaya más rápido"
+  ],
+  "correct": 1,
+  "explanation": "Quien se incorpora debe ceder el paso a los vehículos que ya circulan por la vía principal."
+ },
+ {
+  "id": 23,
+  "topic": "prioridad",
+  "question": "¿Está permitido adelantar por la derecha?",
+  "options": [
+   "Nunca",
+   "Sí, si el vehículo de delante va a girar a la izquierda y hay espacio",
+   "Solo en autovía"
+  ],
+  "correct": 1,
+  "explanation": "Se puede adelantar por la derecha cuando el de delante indica giro a la izquierda y queda espacio suficiente, entre otros casos."
+ },
+ {
+  "id": 24,
+  "topic": "prioridad",
+  "question": "Antes de adelantar en una vía de doble sentido debe comprobar que…",
+  "options": [
+   "No viene ningún vehículo en sentido contrario a distancia peligrosa",
+   "El vehículo adelantado le hace señales",
+   "Hay arcén suficiente"
+  ],
+  "correct": 0,
+  "explanation": "Hay que asegurarse de que el carril contrario está libre en una distancia que permita completar la maniobra."
+ },
+ {
+  "id": 25,
+  "topic": "prioridad",
+  "question": "En una glorieta, ¿quién tiene prioridad?",
+  "options": [
+   "El que entra",
+   "El que ya circula dentro",
+   "El que viene por la derecha"
+  ],
+  "correct": 1,
+  "explanation": "En las glorietas tienen prioridad los vehículos que ya circulan por su interior."
+ },
+ {
+  "id": 26,
+  "topic": "prioridad",
+  "question": "Un vehículo de emergencia con señales acústicas y luminosas se acerca por detrás. Debe…",
+  "options": [
+   "Seguir a su velocidad",
+   "Facilitarle el paso apartándose si es necesario",
+   "Frenar bruscamente en el carril"
+  ],
+  "correct": 1,
+  "explanation": "Hay que facilitar el paso a los vehículos prioritarios, apartándose o deteniéndose si hace falta, sin crear peligro."
+ },
+ {
+  "id": 27,
+  "topic": "prioridad",
+  "question": "Al salir de un garaje a la calle, ¿quién tiene prioridad?",
+  "options": [
+   "El que sale del garaje",
+   "Los peatones y vehículos que circulan por la calle",
+   "Nadie, se pasa por orden de llegada"
+  ],
+  "correct": 1,
+  "explanation": "Quien se incorpora desde un inmueble debe ceder el paso a peatones y vehículos de la vía."
+ },
+ {
+  "id": 28,
+  "topic": "prioridad",
+  "question": "¿Cuándo está prohibido adelantar?",
+  "options": [
+   "En curvas y cambios de rasante sin visibilidad suficiente",
+   "En rectas largas",
+   "De noche en autovía"
+  ],
+  "correct": 0,
+  "explanation": "No se puede adelantar donde la visibilidad no permite completar la maniobra con seguridad."
+ },
+ {
+  "id": 29,
+  "topic": "prioridad",
+  "question": "Un peatón está cruzando por un paso de peatones sin semáforo. Debe…",
+  "options": [
+   "Pasar despacio por detrás",
+   "Detenerse y cederle el paso",
+   "Tocar el claxon para que se apure"
+  ],
+  "correct": 1,
+  "explanation": "En los pasos de peatones hay que ceder el paso y detenerse si es necesario."
+ },
+ {
+  "id": 30,
+  "topic": "prioridad",
+  "question": "En un estrechamiento sin señalizar donde no caben dos vehículos, ¿quién pasa primero?",
+  "options": [
+   "El que haya entrado primero en el estrechamiento",
+   "El turismo frente al camión",
+   "El que toque antes el claxon"
+  ],
+  "correct": 0,
+  "explanation": "Sin señalización, tiene preferencia quien haya entrado primero; si hay duda, el vehículo de mayor dificultad de maniobra."
+ },
+ {
+  "id": 31,
+  "topic": "alcohol",
+  "question": "La tasa máxima de alcohol en aire espirado para un conductor general es…",
+  "options": [
+   "0,25 mg/l",
+   "0,5 mg/l",
+   "0,15 mg/l"
+  ],
+  "correct": 0,
+  "explanation": "La tasa general es 0,5 g/l en sangre, equivalente a 0,25 mg/l en aire espirado."
+ },
+ {
+  "id": 32,
+  "topic": "alcohol",
+  "question": "Un conductor novel (primeros 2 años) no puede superar…",
+  "options": [
+   "0,5 g/l en sangre",
+   "0,3 g/l en sangre",
+   "0,8 g/l en sangre"
+  ],
+  "correct": 1,
+  "explanation": "Los noveles tienen una tasa máxima de 0,3 g/l en sangre (0,15 mg/l en aire espirado) durante dos años."
+ },
+ {
+  "id": 33,
+  "topic": "alcohol",
+  "question": "¿Qué efecto tiene el alcohol sobre la conducción?",
+  "options": [
+   "Mejora los reflejos",
+   "Reduce el campo visual y aumenta el tiempo de reacción",
+   "Solo afecta de noche"
+  ],
+  "correct": 1,
+  "explanation": "El alcohol disminuye la percepción, estrecha el campo visual y retrasa las reacciones."
+ },
+ {
+  "id": 34,
+  "topic": "alcohol",
+  "question": "Usar el móvil sujetándolo con la mano mientras conduce supone…",
+  "options": [
+   "Una multa leve sin puntos",
+   "La pérdida de 6 puntos",
+   "Solo una advertencia"
+  ],
+  "correct": 1,
+  "explanation": "Utilizar el teléfono móvil con la mano al volante detrae 6 puntos del permiso."
+ },
+ {
+  "id": 35,
+  "topic": "alcohol",
+  "question": "¿Está permitido conducir con auriculares conectados al móvil?",
+  "options": [
+   "Sí, si es solo uno",
+   "No, está prohibido",
+   "Solo en ciudad"
+  ],
+  "correct": 1,
+  "explanation": "Está prohibido conducir usando auriculares o cascos conectados a aparatos de sonido."
+ },
+ {
+  "id": 36,
+  "topic": "alcohol",
+  "question": "Si un agente le somete a una prueba de drogas y da positivo, ¿qué ocurre?",
+  "options": [
+   "Nada si se encuentra bien",
+   "Sanción y pérdida de 6 puntos",
+   "Solo una multa económica"
+  ],
+  "correct": 1,
+  "explanation": "Conducir con presencia de drogas en el organismo conlleva sanción y detracción de 6 puntos."
+ },
+ {
+  "id": 37,
+  "topic": "alcohol",
+  "question": "La fatiga al volante provoca…",
+  "options": [
+   "Mayor atención",
+   "Microsueños y errores de trayectoria",
+   "Solo cansancio visual"
+  ],
+  "correct": 1,
+  "explanation": "La fatiga reduce la atención y puede provocar microsueños de gran peligro."
+ },
+ {
+  "id": 38,
+  "topic": "alcohol",
+  "question": "¿Cada cuánto se recomienda parar a descansar en un viaje largo?",
+  "options": [
+   "Cada 4 horas",
+   "Cada 2 horas o 200 km",
+   "Solo al repostar"
+  ],
+  "correct": 1,
+  "explanation": "Se recomienda descansar cada 2 horas o unos 200 km para combatir la fatiga."
+ },
+ {
+  "id": 39,
+  "topic": "alcohol",
+  "question": "Negarse a someterse a las pruebas de alcoholemia…",
+  "options": [
+   "Es un derecho sin consecuencias",
+   "Es un delito",
+   "Solo implica una multa leve"
+  ],
+  "correct": 1,
+  "explanation": "La negativa a someterse a las pruebas de detección es un delito contra la seguridad vial."
+ },
+ {
+  "id": 40,
+  "topic": "alcohol",
+  "question": "Algunos medicamentos pueden…",
+  "options": [
+   "Mejorar la conducción",
+   "Producir somnolencia y afectar a la capacidad de conducir",
+   "Solo afectar si se toman con alcohol"
+  ],
+  "correct": 1,
+  "explanation": "Hay fármacos que causan somnolencia; hay que leer el prospecto y consultar si se va a conducir."
+ },
+ {
+  "id": 41,
+  "topic": "seguridad",
+  "question": "El cinturón de seguridad es obligatorio…",
+  "options": [
+   "Solo en carretera",
+   "En todos los asientos y en cualquier vía",
+   "Solo para el conductor"
+  ],
+  "correct": 1,
+  "explanation": "Todos los ocupantes deben usar cinturón en cualquier vía, también en ciudad y en asientos traseros."
+ },
+ {
+  "id": 42,
+  "topic": "seguridad",
+  "question": "Un menor de 135 cm de estatura debe viajar…",
+  "options": [
+   "En el asiento delantero con cinturón",
+   "Con un sistema de retención infantil adecuado, normalmente detrás",
+   "En brazos de un adulto"
+  ],
+  "correct": 1,
+  "explanation": "Los menores de 135 cm deben usar un sistema de retención homologado a su talla y peso."
+ },
+ {
+  "id": 43,
+  "topic": "seguridad",
+  "question": "El reposacabezas debe colocarse…",
+  "options": [
+   "Lo más bajo posible",
+   "A la altura de la cabeza, con su parte superior a la altura de los ojos o por encima",
+   "No importa su posición"
+  ],
+  "correct": 1,
+  "explanation": "Bien regulado, el reposacabezas protege el cuello en caso de alcance trasero."
+ },
+ {
+  "id": 44,
+  "topic": "seguridad",
+  "question": "El airbag sustituye al cinturón de seguridad.",
+  "options": [
+   "Verdadero",
+   "Falso, son complementarios",
+   "Solo en ciudad"
+  ],
+  "correct": 1,
+  "explanation": "El airbag es un complemento; sin cinturón puede incluso causar lesiones graves."
+ },
+ {
+  "id": 45,
+  "topic": "seguridad",
+  "question": "¿Qué presión deben llevar los neumáticos?",
+  "options": [
+   "La máxima que indica el neumático",
+   "La recomendada por el fabricante del vehículo",
+   "Da igual si se revisa una vez al año"
+  ],
+  "correct": 1,
+  "explanation": "Hay que seguir la presión indicada por el fabricante, revisándola en frío periódicamente."
+ },
+ {
+  "id": 46,
+  "topic": "seguridad",
+  "question": "La profundidad mínima legal del dibujo del neumático es…",
+  "options": [
+   "1,6 mm",
+   "3 mm",
+   "0,8 mm"
+  ],
+  "correct": 0,
+  "explanation": "Por debajo de 1,6 mm de profundidad el neumático es ilegal y peligroso, sobre todo con lluvia."
+ },
+ {
+  "id": 47,
+  "topic": "seguridad",
+  "question": "Si se enciende el testigo rojo del aceite en marcha, debe…",
+  "options": [
+   "Seguir hasta llegar a destino",
+   "Detenerse en lugar seguro y apagar el motor",
+   "Acelerar para que se apague"
+  ],
+  "correct": 1,
+  "explanation": "La falta de presión de aceite puede destruir el motor: hay que parar cuanto antes con seguridad."
+ },
+ {
+  "id": 48,
+  "topic": "seguridad",
+  "question": "Ante una avería en carretera, la señal V-16…",
+  "options": [
+   "Sustituye a los triángulos y se coloca en el techo",
+   "Solo sirve de noche",
+   "Se coloca 50 metros detrás"
+  ],
+  "correct": 0,
+  "explanation": "La luz V-16 conectada es obligatoria desde 2026 y se coloca en la parte más alta del vehículo sin bajar de él."
+ },
+ {
+  "id": 49,
+  "topic": "seguridad",
+  "question": "En caso de aquaplaning, lo correcto es…",
+  "options": [
+   "Frenar fuerte",
+   "Soltar el acelerador y mantener firme la dirección",
+   "Girar el volante bruscamente"
+  ],
+  "correct": 1,
+  "explanation": "Ante el aquaplaning no hay que frenar ni girar bruscamente; se levanta el pie del acelerador."
+ },
+ {
+  "id": 50,
+  "topic": "seguridad",
+  "question": "El chaleco reflectante debe llevarse…",
+  "options": [
+   "En el maletero",
+   "Al alcance del conductor, dentro del habitáculo",
+   "No es obligatorio llevarlo"
+  ],
+  "correct": 1,
+  "explanation": "Hay que ponérselo antes de bajar del vehículo, por lo que debe estar en el habitáculo."
+ },
+ {
+  "id": 51,
+  "topic": "alumbrado",
+  "question": "La luz de cruce (corta) es obligatoria…",
+  "options": [
+   "Solo de noche en carretera",
+   "Entre la puesta y la salida del sol, y en túneles",
+   "Solo con lluvia"
+  ],
+  "correct": 1,
+  "explanation": "De noche, en túneles y con visibilidad reducida hay que llevar encendida la luz de cruce."
+ },
+ {
+  "id": 52,
+  "topic": "alumbrado",
+  "question": "La luz de largo alcance (larga) no debe usarse…",
+  "options": [
+   "En autovía",
+   "Cuando pueda deslumbrar a otros usuarios",
+   "Fuera de poblado"
+  ],
+  "correct": 1,
+  "explanation": "Hay que cambiar a cruce al cruzarse con otros vehículos o seguir a uno de cerca."
+ },
+ {
+  "id": 53,
+  "topic": "alumbrado",
+  "question": "La luz antiniebla trasera solo debe encenderse…",
+  "options": [
+   "Con lluvia ligera",
+   "Con niebla espesa, lluvia muy intensa o nevada fuerte",
+   "Siempre de noche"
+  ],
+  "correct": 1,
+  "explanation": "La antiniebla trasera deslumbra; solo se usa con visibilidad muy reducida."
+ },
+ {
+  "id": 54,
+  "topic": "alumbrado",
+  "question": "¿Cuándo es obligatorio llevar las luces de cruce de día?",
+  "options": [
+   "Nunca",
+   "En túneles y carriles reversibles o de sentido contrario al habitual",
+   "Solo en invierno"
+  ],
+  "correct": 1,
+  "explanation": "En túneles, carriles reversibles y con condiciones adversas hay que llevar la luz de cruce también de día."
+ },
+ {
+  "id": 55,
+  "topic": "alumbrado",
+  "question": "Al circular de noche por una vía urbana bien iluminada debe llevar…",
+  "options": [
+   "La luz larga",
+   "La luz de cruce",
+   "Solo la de posición"
+  ],
+  "correct": 1,
+  "explanation": "En poblado de noche se circula con luz de cruce; la larga está prohibida en vías urbanas iluminadas."
+ },
+ {
+  "id": 56,
+  "topic": "alumbrado",
+  "question": "Si se funde una bombilla de cruce de noche, debe…",
+  "options": [
+   "Seguir con la otra sin más",
+   "Repararla cuanto antes y extremar la precaución",
+   "Usar la antiniebla trasera"
+  ],
+  "correct": 1,
+  "explanation": "Circular con el alumbrado deficiente es sancionable y peligroso; hay que repararlo lo antes posible."
+ },
+ {
+  "id": 57,
+  "topic": "alumbrado",
+  "question": "Las luces de posición sirven para…",
+  "options": [
+   "Iluminar la calzada",
+   "Hacer visible el vehículo cuando está parado o estacionado de noche",
+   "Sustituir a las de cruce en marcha"
+  ],
+  "correct": 1,
+  "explanation": "La luz de posición señala la presencia y anchura del vehículo, no ilumina la vía."
+ },
+ {
+  "id": 58,
+  "topic": "alumbrado",
+  "question": "Con lluvia intensa durante el día debe encender…",
+  "options": [
+   "Solo las de posición",
+   "La luz de cruce",
+   "Ninguna, es de día"
+  ],
+  "correct": 1,
+  "explanation": "Con lluvia, niebla o nieve que reduzcan la visibilidad hay que usar la luz de cruce."
+ },
+ {
+  "id": 59,
+  "topic": "alumbrado",
+  "question": "El alumbrado de la matrícula debe funcionar…",
+  "options": [
+   "Solo en la ITV",
+   "Siempre que se usen las luces de posición o cruce",
+   "No es obligatorio"
+  ],
+  "correct": 1,
+  "explanation": "La placa trasera debe estar iluminada y legible de noche."
+ },
+ {
+  "id": 60,
+  "topic": "alumbrado",
+  "question": "Al adelantar de noche fuera de poblado, puede usar la luz larga…",
+  "options": [
+   "Nunca",
+   "Si no deslumbra al vehículo adelantado ni a los de sentido contrario",
+   "Solo al terminar la maniobra"
+  ],
+  "correct": 1,
+  "explanation": "Se puede usar la larga si no se deslumbra a nadie; hay que volver a cruce al acercarse al adelantado."
+ },
+ {
+  "id": 61,
+  "topic": "estacionamiento",
+  "question": "Está prohibido estacionar…",
+  "options": [
+   "En una calle ancha",
+   "En pasos de peatones y sus proximidades",
+   "Junto a un bordillo pintado de blanco"
+  ],
+  "correct": 1,
+  "explanation": "No se puede estacionar en pasos de peatones ni donde se impida su visibilidad o uso."
+ },
+ {
+  "id": 62,
+  "topic": "estacionamiento",
+  "question": "La diferencia entre parada y estacionamiento es que la parada…",
+  "options": [
+   "Dura menos de dos minutos y el conductor no abandona el vehículo",
+   "Es siempre gratuita",
+   "Solo se hace en doble fila"
+  ],
+  "correct": 0,
+  "explanation": "La parada es una inmovilización inferior a dos minutos sin que el conductor abandone el puesto."
+ },
+ {
+  "id": 63,
+  "topic": "estacionamiento",
+  "question": "Al estacionar en una pendiente descendente, conviene…",
+  "options": [
+   "Dejar el freno de mano sin poner",
+   "Girar las ruedas hacia el bordillo y poner el freno de estacionamiento",
+   "Dejar el coche en punto muerto sin freno"
+  ],
+  "correct": 1,
+  "explanation": "En pendiente hay que asegurar el vehículo con el freno y orientando las ruedas hacia el bordillo."
+ },
+ {
+  "id": 64,
+  "topic": "estacionamiento",
+  "question": "¿Se puede estacionar en doble fila?",
+  "options": [
+   "Sí, con los intermitentes",
+   "No, está prohibido",
+   "Solo de noche"
+  ],
+  "correct": 1,
+  "explanation": "El estacionamiento en doble fila está prohibido; los intermitentes no lo legalizan."
+ },
+ {
+  "id": 65,
+  "topic": "estacionamiento",
+  "question": "Al abrir la puerta para bajar del coche debe…",
+  "options": [
+   "Abrirla de golpe si no se oye nada",
+   "Comprobar que no viene ningún vehículo o ciclista",
+   "Solo mirar si es de noche"
+  ],
+  "correct": 1,
+  "explanation": "Hay que asegurarse de no poner en peligro a otros usuarios, especialmente ciclistas y motoristas."
+ },
+ {
+  "id": 66,
+  "topic": "estacionamiento",
+  "question": "En una vía urbana de doble sentido sin señalización, se estaciona…",
+  "options": [
+   "En cualquier lado",
+   "En el lado derecho en el sentido de la marcha",
+   "En el centro"
+  ],
+  "correct": 1,
+  "explanation": "Como norma, el estacionamiento se realiza en el lado derecho en el sentido de la marcha."
+ },
+ {
+  "id": 67,
+  "topic": "estacionamiento",
+  "question": "Está prohibido parar y estacionar…",
+  "options": [
+   "En curvas y cambios de rasante con visibilidad reducida",
+   "En calles residenciales",
+   "Frente a un parque"
+  ],
+  "correct": 0,
+  "explanation": "Donde la visibilidad es reducida, parar o estacionar crea un grave peligro."
+ },
+ {
+  "id": 68,
+  "topic": "estacionamiento",
+  "question": "Las plazas reservadas para personas con movilidad reducida…",
+  "options": [
+   "Pueden usarse si es solo un momento",
+   "Solo pueden usarlas vehículos con la tarjeta correspondiente",
+   "Son para cualquier vehículo de noche"
+  ],
+  "correct": 1,
+  "explanation": "Usarlas sin autorización es una infracción grave y una falta de respeto."
+ },
+ {
+  "id": 69,
+  "topic": "estacionamiento",
+  "question": "Al estacionar de noche en una vía insuficientemente iluminada fuera de poblado debe…",
+  "options": [
+   "Dejar las luces de posición encendidas",
+   "Apagar todas las luces",
+   "Dejar la luz larga puesta"
+  ],
+  "correct": 0,
+  "explanation": "El vehículo estacionado debe quedar señalizado con las luces de posición si no hay iluminación suficiente."
+ },
+ {
+  "id": 70,
+  "topic": "estacionamiento",
+  "question": "Antes de iniciar la marcha desde un estacionamiento debe…",
+  "options": [
+   "Salir sin señalizar si no viene nadie",
+   "Señalizar la maniobra y comprobar los espejos y el ángulo muerto",
+   "Tocar el claxon"
+  ],
+  "correct": 1,
+  "explanation": "Toda maniobra debe señalizarse con antelación y realizarse sin peligro para los demás."
+ },
+ {
+  "id": 71,
+  "topic": "documentacion",
+  "question": "El permiso de conducir B tiene una vigencia general de…",
+  "options": [
+   "5 años",
+   "10 años hasta los 65, y 5 a partir de esa edad",
+   "Es para toda la vida"
+  ],
+  "correct": 1,
+  "explanation": "El permiso B se renueva cada 10 años hasta los 65 y cada 5 años después."
+ },
+ {
+  "id": 72,
+  "topic": "documentacion",
+  "question": "¿Cuántos puntos tiene inicialmente un conductor novel?",
+  "options": [
+   "12",
+   "8",
+   "15"
+  ],
+  "correct": 1,
+  "explanation": "Al obtener el permiso se empieza con 8 puntos; a los dos años sin infracciones se pasa a 12."
+ },
+ {
+  "id": 73,
+  "topic": "documentacion",
+  "question": "El saldo máximo de puntos que se puede alcanzar es…",
+  "options": [
+   "12",
+   "15",
+   "20"
+  ],
+  "correct": 1,
+  "explanation": "Con años sin infracciones se puede llegar a un máximo de 15 puntos."
+ },
+ {
+  "id": 74,
+  "topic": "documentacion",
+  "question": "Con el permiso B puede conducir turismos de hasta…",
+  "options": [
+   "3.500 kg de MMA y 9 plazas incluido el conductor",
+   "5.000 kg",
+   "Solo 5 plazas"
+  ],
+  "correct": 0,
+  "explanation": "El B autoriza vehículos de hasta 3.500 kg y 9 plazas incluido el conductor."
+ },
+ {
+  "id": 75,
+  "topic": "documentacion",
+  "question": "Un turismo nuevo debe pasar su primera ITV a los…",
+  "options": [
+   "2 años",
+   "4 años",
+   "6 años"
+  ],
+  "correct": 1,
+  "explanation": "La primera ITV de un turismo es a los 4 años; luego cada 2 hasta los 10, y después anual."
+ },
+ {
+  "id": 76,
+  "topic": "documentacion",
+  "question": "Circular sin el seguro obligatorio en vigor supone…",
+  "options": [
+   "Solo una advertencia",
+   "Sanción económica y posible inmovilización del vehículo",
+   "Pérdida automática del permiso"
+  ],
+  "correct": 1,
+  "explanation": "El seguro de responsabilidad civil es obligatorio; circular sin él conlleva multa e inmovilización."
+ },
+ {
+  "id": 77,
+  "topic": "documentacion",
+  "question": "Si pierde todos los puntos, para recuperar el permiso debe…",
+  "options": [
+   "Esperar un mes",
+   "Realizar un curso de sensibilización y superar una prueba teórica",
+   "Pagar una tasa"
+  ],
+  "correct": 1,
+  "explanation": "Tras la pérdida de vigencia hay que hacer el curso de recuperación y aprobar el examen teórico."
+ },
+ {
+  "id": 78,
+  "topic": "documentacion",
+  "question": "La documentación que debe llevar en el vehículo incluye…",
+  "options": [
+   "Solo el permiso de conducir",
+   "Permiso de conducir, permiso de circulación y tarjeta de ITV",
+   "La factura de compra"
+  ],
+  "correct": 1,
+  "explanation": "Son obligatorios el permiso de conducir, el de circulación y la tarjeta de inspección técnica."
+ },
+ {
+  "id": 79,
+  "topic": "documentacion",
+  "question": "¿Puede conducir con el permiso caducado si ya ha pedido cita para renovarlo?",
+  "options": [
+   "Sí, durante un mes",
+   "No, conducir con el permiso caducado es sancionable",
+   "Solo en ciudad"
+  ],
+  "correct": 1,
+  "explanation": "Hay que renovar antes de que caduque; circular con él vencido conlleva sanción."
+ },
+ {
+  "id": 80,
+  "topic": "documentacion",
+  "question": "No llevar puesto el cinturón de seguridad supone la pérdida de…",
+  "options": [
+   "2 puntos",
+   "4 puntos",
+   "6 puntos"
+  ],
+  "correct": 1,
+  "explanation": "No usar el cinturón, el casco o los sistemas de retención infantil detrae 4 puntos."
+ },
+ {
+  "id": 81,
+  "topic": "auxilios",
+  "question": "Ante un accidente, el orden correcto de actuación es…",
+  "options": [
+   "Socorrer, proteger y avisar",
+   "Proteger, avisar y socorrer (PAS)",
+   "Avisar, socorrer y proteger"
+  ],
+  "correct": 1,
+  "explanation": "La conducta PAS: primero Proteger la zona, después Avisar al 112 y por último Socorrer."
+ },
+ {
+  "id": 82,
+  "topic": "auxilios",
+  "question": "El número de emergencias en toda Europa es…",
+  "options": [
+   "091",
+   "112",
+   "061"
+  ],
+  "correct": 1,
+  "explanation": "El 112 es el teléfono único de emergencias en la Unión Europea."
+ },
+ {
+  "id": 83,
+  "topic": "auxilios",
+  "question": "A un herido inconsciente que respira debe colocarlo…",
+  "options": [
+   "Boca arriba con las piernas elevadas",
+   "En posición lateral de seguridad",
+   "Sentado"
+  ],
+  "correct": 1,
+  "explanation": "La posición lateral de seguridad mantiene la vía aérea libre y evita la aspiración."
+ },
+ {
+  "id": 84,
+  "topic": "auxilios",
+  "question": "Ante una hemorragia externa abundante, lo primero es…",
+  "options": [
+   "Aplicar un torniquete",
+   "Comprimir directamente la herida con un apósito limpio",
+   "Darle agua al herido"
+  ],
+  "correct": 1,
+  "explanation": "La compresión directa sobre la herida es la primera medida para detener una hemorragia."
+ },
+ {
+  "id": 85,
+  "topic": "auxilios",
+  "question": "¿Debe sacar a un herido de un vehículo accidentado?",
+  "options": [
+   "Siempre, cuanto antes",
+   "Solo si hay peligro inminente, como un incendio",
+   "Nunca, aunque arda el coche"
+  ],
+  "correct": 1,
+  "explanation": "Mover a un herido puede agravar lesiones medulares; solo se hace si su vida corre peligro inmediato."
+ },
+ {
+  "id": 86,
+  "topic": "auxilios",
+  "question": "Si una persona no respira y no tiene pulso, debe…",
+  "options": [
+   "Esperar a la ambulancia sin tocarla",
+   "Iniciar la reanimación cardiopulmonar (RCP)",
+   "Darle palmadas en la espalda"
+  ],
+  "correct": 1,
+  "explanation": "Ante una parada cardiorrespiratoria hay que iniciar compresiones torácicas de inmediato y pedir un desfibrilador."
+ },
+ {
+  "id": 87,
+  "topic": "auxilios",
+  "question": "A un herido con quemaduras debe…",
+  "options": [
+   "Aplicarle pomada o hielo directamente",
+   "Enfriar la zona con agua y cubrirla con un paño limpio",
+   "Retirar la ropa pegada a la quemadura"
+  ],
+  "correct": 1,
+  "explanation": "Se enfría con agua corriente y se cubre sin retirar tejidos adheridos ni aplicar productos."
+ },
+ {
+  "id": 88,
+  "topic": "auxilios",
+  "question": "Si presencia un accidente con heridos y no se detiene a ayudar…",
+  "options": [
+   "No pasa nada si tiene prisa",
+   "Puede incurrir en un delito de omisión del deber de socorro",
+   "Solo es falta si es de noche"
+  ],
+  "correct": 1,
+  "explanation": "No socorrer pudiendo hacerlo sin riesgo es un delito."
+ },
+ {
+  "id": 89,
+  "topic": "auxilios",
+  "question": "Al avisar al 112 debe indicar…",
+  "options": [
+   "Solo que ha habido un accidente",
+   "Lugar exacto, número de heridos y su estado aparente",
+   "Su nombre y poco más"
+  ],
+  "correct": 1,
+  "explanation": "Dar la localización precisa y el estado de los heridos agiliza la llegada de la ayuda."
+ },
+ {
+  "id": 90,
+  "topic": "auxilios",
+  "question": "A un motorista accidentado, el casco…",
+  "options": [
+   "Se le quita siempre",
+   "No se le quita salvo que no respire y sea necesario para reanimarlo",
+   "Se le quita para que respire mejor"
+  ],
+  "correct": 1,
+  "explanation": "Retirar el casco puede agravar una lesión cervical; solo se hace si es imprescindible para la RCP."
+ },
+ {
+  "id": 91,
+  "topic": "medioambiente",
+  "question": "Para ahorrar combustible conviene…",
+  "options": [
+   "Circular con las ventanillas bajadas en autovía",
+   "Mantener una velocidad uniforme y anticiparse al tráfico",
+   "Acelerar y frenar con frecuencia"
+  ],
+  "correct": 1,
+  "explanation": "La conducción suave y anticipada reduce notablemente el consumo y las emisiones."
+ },
+ {
+  "id": 92,
+  "topic": "medioambiente",
+  "question": "Circular con la presión de los neumáticos baja…",
+  "options": [
+   "Reduce el consumo",
+   "Aumenta el consumo y el desgaste",
+   "No afecta a nada"
+  ],
+  "correct": 1,
+  "explanation": "Una presión insuficiente aumenta la resistencia a la rodadura, el consumo y el riesgo de reventón."
+ },
+ {
+  "id": 93,
+  "topic": "medioambiente",
+  "question": "El uso del aire acondicionado…",
+  "options": [
+   "No afecta al consumo",
+   "Aumenta el consumo de combustible",
+   "Reduce las emisiones"
+  ],
+  "correct": 1,
+  "explanation": "El climatizador exige energía del motor y eleva el consumo, sobre todo en ciudad."
+ },
+ {
+  "id": 94,
+  "topic": "medioambiente",
+  "question": "Al arrancar un motor moderno de gasolina o diésel debe…",
+  "options": [
+   "Dejarlo calentar varios minutos parado",
+   "Iniciar la marcha suavemente sin esperar",
+   "Acelerar en vacío para que caliente antes"
+  ],
+  "correct": 1,
+  "explanation": "Los motores actuales no necesitan calentarse al ralentí; se arranca y se circula con suavidad."
+ },
+ {
+  "id": 95,
+  "topic": "medioambiente",
+  "question": "Llevar una baca o cofre en el techo sin usar…",
+  "options": [
+   "Mejora la aerodinámica",
+   "Aumenta el consumo por la resistencia al aire",
+   "No tiene ningún efecto"
+  ],
+  "correct": 1,
+  "explanation": "Todo elemento exterior aumenta la resistencia aerodinámica y el consumo; hay que retirarlo si no se usa."
+ },
+ {
+  "id": 96,
+  "topic": "medioambiente",
+  "question": "Cambiar a una marcha más larga cuanto antes, sin forzar el motor…",
+  "options": [
+   "Aumenta el consumo",
+   "Reduce el consumo y el ruido",
+   "Daña siempre el motor"
+  ],
+  "correct": 1,
+  "explanation": "Circular en marchas largas a bajas revoluciones ahorra combustible en conducción eficiente."
+ },
+ {
+  "id": 97,
+  "topic": "medioambiente",
+  "question": "En una bajada prolongada, para ahorrar combustible conviene…",
+  "options": [
+   "Bajar en punto muerto",
+   "Bajar con una marcha engranada y sin acelerar",
+   "Apagar el motor"
+  ],
+  "correct": 1,
+  "explanation": "Con una marcha engranada y sin acelerar, el consumo es prácticamente nulo y se retiene el vehículo."
+ },
+ {
+  "id": 98,
+  "topic": "medioambiente",
+  "question": "El exceso de peso en el vehículo…",
+  "options": [
+   "Reduce el consumo",
+   "Aumenta el consumo y alarga la distancia de frenado",
+   "Solo afecta a la suspensión"
+  ],
+  "correct": 1,
+  "explanation": "Transportar peso innecesario eleva el consumo y empeora la frenada y la estabilidad."
+ },
+ {
+  "id": 99,
+  "topic": "medioambiente",
+  "question": "Las etiquetas ambientales de la DGT sirven para…",
+  "options": [
+   "Decorar el parabrisas",
+   "Identificar el nivel de emisiones y aplicar restricciones de circulación",
+   "Sustituir a la ITV"
+  ],
+  "correct": 1,
+  "explanation": "Las etiquetas 0, ECO, C y B clasifican los vehículos según sus emisiones para las zonas de bajas emisiones."
+ },
+ {
+  "id": 100,
+  "topic": "medioambiente",
+  "question": "Planificar la ruta antes de salir ayuda a…",
+  "options": [
+   "Consumir más",
+   "Evitar atascos, ahorrar tiempo y combustible",
+   "Llegar siempre antes aunque haya tráfico"
+  ],
+  "correct": 1,
+  "explanation": "Elegir el itinerario y la hora adecuados reduce consumo, emisiones y estrés."
+ },
+ {
+  "id": 101,
+  "topic": "senales",
+  "question": "Una señal circular con el borde rojo y un número 50 en el interior indica…",
+  "options": [
+   "Velocidad máxima de 50 km/h",
+   "Distancia de 50 metros al peligro",
+   "Velocidad mínima de 50 km/h"
+  ],
+  "correct": 0,
+  "explanation": "El círculo rojo con número es prohibición: no superar esa velocidad."
+ },
+ {
+  "id": 102,
+  "topic": "senales",
+  "question": "La señal de «fin de prohibiciones» es circular blanca con una franja diagonal…",
+  "options": [
+   "Azul",
+   "Negra",
+   "Roja"
+  ],
+  "correct": 1,
+  "explanation": "La franja diagonal negra sobre fondo blanco marca el fin de las prohibiciones anteriores."
+ },
+ {
+  "id": 103,
+  "topic": "senales",
+  "question": "Un semáforo con una flecha verde iluminada junto al rojo principal permite…",
+  "options": [
+   "Pasar sin ceder el paso",
+   "Seguir en cualquier dirección",
+   "Girar en el sentido de la flecha cediendo el paso"
+  ],
+  "correct": 2,
+  "explanation": "La flecha verde autoriza ese giro, pero hay que ceder el paso a quienes tienen verde."
+ },
+ {
+  "id": 104,
+  "topic": "senales",
+  "question": "Las marcas viales de color amarillo indican normalmente…",
+  "options": [
+   "Una prohibición o restricción temporal, como obras",
+   "El borde de la calzada",
+   "Un carril reservado a autobuses"
+  ],
+  "correct": 0,
+  "explanation": "El amarillo se usa en señalización circunstancial, por ejemplo en obras."
+ },
+ {
+  "id": 105,
+  "topic": "senales",
+  "question": "Una señal triangular con un ciervo saltando advierte de…",
+  "options": [
+   "Un zoo próximo",
+   "Animales en libertad cruzando la vía",
+   "Prohibición de cazar"
+  ],
+  "correct": 1,
+  "explanation": "Advierte del peligro de animales en libertad en la calzada."
+ },
+ {
+  "id": 106,
+  "topic": "senales",
+  "question": "Si un agente mueve el brazo de arriba abajo con la palma hacia el suelo, ordena…",
+  "options": [
+   "Acelerar",
+   "Detenerse",
+   "Reducir la velocidad"
+  ],
+  "correct": 2,
+  "explanation": "Ese gesto indica que se modere la velocidad."
+ },
+ {
+  "id": 107,
+  "topic": "senales",
+  "question": "La señal circular azul con el número 40 dentro obliga a circular…",
+  "options": [
+   "Como mínimo a 40 km/h",
+   "Exactamente a 40 km/h",
+   "Como máximo a 40 km/h"
+  ],
+  "correct": 0,
+  "explanation": "El círculo azul con número es velocidad mínima obligatoria."
+ },
+ {
+  "id": 108,
+  "topic": "senales",
+  "question": "Una línea discontinua junto a una continua en el centro: ¿quién puede cruzarlas?",
+  "options": [
+   "Nadie",
+   "Solo quien circula junto a la discontinua",
+   "Solo quien circula junto a la continua"
+  ],
+  "correct": 1,
+  "explanation": "Puede cruzar quien tiene la discontinua a su lado; el otro, no."
+ },
+ {
+  "id": 109,
+  "topic": "senales",
+  "question": "La señal de «entrada prohibida» (círculo rojo con franja blanca horizontal) prohíbe…",
+  "options": [
+   "Circular a más de 30 km/h",
+   "Estacionar",
+   "Entrar en esa vía en ese sentido"
+  ],
+  "correct": 2,
+  "explanation": "Prohíbe la entrada a toda clase de vehículos en ese sentido."
+ },
+ {
+  "id": 110,
+  "topic": "senales",
+  "question": "Un panel rectangular con fondo amarillo y un símbolo de obras indica…",
+  "options": [
+   "Señalización circunstancial por obras",
+   "Una zona de descanso",
+   "Un desvío permanente"
+  ],
+  "correct": 0,
+  "explanation": "El fondo amarillo identifica la señalización temporal de obras."
+ },
+ {
+  "id": 111,
+  "topic": "senales",
+  "question": "La nueva señal que prohíbe la entrada a vehículos de movilidad personal (patinetes) pertenece al grupo de…",
+  "options": [
+   "Peligro",
+   "Reglamentación",
+   "Indicación"
+  ],
+  "correct": 1,
+  "explanation": "Es una señal de reglamentación (prohibición), incorporada en el catálogo de 2025."
+ },
+ {
+  "id": 112,
+  "topic": "senales",
+  "question": "Ante un semáforo en rojo intermitente en un paso a nivel debe…",
+  "options": [
+   "Acelerar para cruzar antes",
+   "Pasar con precaución",
+   "Detenerse y no cruzar hasta que se apague"
+  ],
+  "correct": 2,
+  "explanation": "El rojo intermitente en paso a nivel prohíbe el paso."
+ },
+ {
+  "id": 113,
+  "topic": "velocidad",
+  "question": "La distancia de frenado aumenta si…",
+  "options": [
+   "La calzada está mojada",
+   "Se circula con marchas largas",
+   "El vehículo es nuevo"
+  ],
+  "correct": 0,
+  "explanation": "Con el firme mojado disminuye la adherencia y se alarga la frenada."
+ },
+ {
+  "id": 114,
+  "topic": "velocidad",
+  "question": "El tiempo de reacción normal de un conductor es aproximadamente de…",
+  "options": [
+   "0,1 segundos",
+   "0,75 segundos",
+   "3 segundos"
+  ],
+  "correct": 1,
+  "explanation": "Se estima en unos 0,75 segundos en condiciones normales."
+ },
+ {
+  "id": 115,
+  "topic": "velocidad",
+  "question": "A 120 km/h, durante el tiempo de reacción el coche recorre unos…",
+  "options": [
+   "60 metros",
+   "5 metros",
+   "25 metros"
+  ],
+  "correct": 2,
+  "explanation": "A 120 km/h se recorren unos 33 m/s; en 0,75 s, unos 25 m."
+ },
+ {
+  "id": 116,
+  "topic": "velocidad",
+  "question": "La velocidad mínima genérica en una carretera convencional es de…",
+  "options": [
+   "45 km/h",
+   "60 km/h",
+   "30 km/h"
+  ],
+  "correct": 0,
+  "explanation": "Es la mitad de la máxima genérica (90), es decir, 45 km/h."
+ },
+ {
+  "id": 117,
+  "topic": "velocidad",
+  "question": "Un turismo con remolque ligero en autovía no puede superar…",
+  "options": [
+   "80 km/h",
+   "90 km/h",
+   "100 km/h"
+  ],
+  "correct": 1,
+  "explanation": "Con remolque, el límite en autovía y autopista es 90 km/h."
+ },
+ {
+  "id": 118,
+  "topic": "velocidad",
+  "question": "En una vía urbana de plataforma única compartida con peatones, el límite es…",
+  "options": [
+   "30 km/h",
+   "50 km/h",
+   "20 km/h"
+  ],
+  "correct": 2,
+  "explanation": "En calles de plataforma única el máximo es 20 km/h y el peatón tiene prioridad."
+ },
+ {
+  "id": 119,
+  "topic": "velocidad",
+  "question": "Si llueve intensamente, la distancia de seguridad debe…",
+  "options": [
+   "Aumentarse",
+   "Reducirse para ver mejor",
+   "Mantenerse igual"
+  ],
+  "correct": 0,
+  "explanation": "Con lluvia se frena peor: hay que dejar más distancia."
+ },
+ {
+  "id": 120,
+  "topic": "velocidad",
+  "question": "Circular a una velocidad anormalmente reducida sin causa justificada…",
+  "options": [
+   "Está permitido siempre",
+   "Puede ser sancionado por entorpecer la circulación",
+   "Solo se sanciona en autovía"
+  ],
+  "correct": 1,
+  "explanation": "Ir demasiado despacio sin motivo entorpece y es sancionable."
+ },
+ {
+  "id": 121,
+  "topic": "velocidad",
+  "question": "La distancia de detención es la suma de…",
+  "options": [
+   "Distancia de seguridad y de frenado",
+   "Distancia recorrida en un segundo",
+   "Distancia de reacción y distancia de frenado"
+  ],
+  "correct": 2,
+  "explanation": "Detención = reacción + frenado."
+ },
+ {
+  "id": 122,
+  "topic": "velocidad",
+  "question": "En un paso inferior o túnel urbano, la velocidad máxima genérica es…",
+  "options": [
+   "La de la vía, salvo señalización",
+   "30 km/h",
+   "50 km/h"
+  ],
+  "correct": 0,
+  "explanation": "No hay límite especial genérico: manda la señalización de la vía."
+ },
+ {
+  "id": 123,
+  "topic": "velocidad",
+  "question": "Al adelantar a un ciclista fuera de poblado debe reducir la velocidad…",
+  "options": [
+   "Al menos 10 km/h bajo el límite",
+   "Al menos 20 km/h bajo el límite",
+   "No es necesario reducir"
+  ],
+  "correct": 1,
+  "explanation": "Desde octubre de 2026: mínimo 20 km/h por debajo del límite y 1,5 m laterales."
+ },
+ {
+  "id": 124,
+  "topic": "velocidad",
+  "question": "En poblado, tras un ciclista que circula por su mismo carril debe dejar al menos…",
+  "options": [
+   "10 metros",
+   "2 metros",
+   "5 metros"
+  ],
+  "correct": 2,
+  "explanation": "La reforma de 2026 fija 5 metros mínimos de separación en ciudad."
+ },
+ {
+  "id": 125,
+  "topic": "prioridad",
+  "question": "Al adelantar a un ciclista en una vía con dos carriles por sentido debe…",
+  "options": [
+   "Cambiar completamente de carril",
+   "Tocar el claxon y pasar",
+   "Dejar 1,5 m sin cambiar de carril"
+  ],
+  "correct": 0,
+  "explanation": "Desde 2026 hay que ocupar totalmente el carril contiguo si hay más de uno por sentido."
+ },
+ {
+  "id": 126,
+  "topic": "prioridad",
+  "question": "En una retención en autovía con el tráfico detenido, para crear el carril de emergencia los vehículos de dos carriles deben…",
+  "options": [
+   "Orillarse ambos a la derecha",
+   "Orillarse a ambos lados dejando libre el centro",
+   "Seguir por el arcén"
+  ],
+  "correct": 1,
+  "explanation": "Con dos carriles se abre el pasillo central; con tres, entre el izquierdo y el central."
+ },
+ {
+  "id": 127,
+  "topic": "prioridad",
+  "question": "Con nieve dificultando la circulación en autovía está prohibido…",
+  "options": [
+   "Usar cadenas",
+   "Circular por el carril derecho",
+   "Adelantar, dejando libre el carril izquierdo"
+  ],
+  "correct": 2,
+  "explanation": "El carril izquierdo queda para emergencias y quitanieves."
+ },
+ {
+  "id": 128,
+  "topic": "prioridad",
+  "question": "Al rebasar un vehículo inmovilizado por avería en la calzada debe…",
+  "options": [
+   "Dejar 1,5 m laterales y reducir 20 km/h bajo el límite",
+   "Detenerse siempre detrás",
+   "Pasar pegado y rápido"
+  ],
+  "correct": 0,
+  "explanation": "Es la norma vigente desde octubre de 2026 para vehículos inmovilizados."
+ },
+ {
+  "id": 129,
+  "topic": "prioridad",
+  "question": "En un cruce, un tranvía que se acerca tiene prioridad…",
+  "options": [
+   "Nunca",
+   "Siempre, salvo señalización contraria",
+   "Solo si va vacío"
+  ],
+  "correct": 1,
+  "explanation": "El tranvía tiene prioridad en intersecciones salvo señal en contra."
+ },
+ {
+  "id": 130,
+  "topic": "prioridad",
+  "question": "Al girar a la izquierda en una intersección debe ceder el paso a…",
+  "options": [
+   "Nadie, tiene prioridad",
+   "Solo a los peatones",
+   "Los vehículos que vienen de frente y los peatones"
+  ],
+  "correct": 2,
+  "explanation": "Quien gira a la izquierda cede a los de frente y a peatones."
+ },
+ {
+  "id": 131,
+  "topic": "prioridad",
+  "question": "Un autobús señaliza la salida de una parada en poblado. Debe…",
+  "options": [
+   "Facilitar su incorporación reduciendo la velocidad o deteniéndose",
+   "Tocar el claxon",
+   "Adelantarle rápidamente"
+  ],
+  "correct": 0,
+  "explanation": "En poblado hay que facilitar la salida del autobús de la parada."
+ },
+ {
+  "id": 132,
+  "topic": "prioridad",
+  "question": "En una glorieta, para salir debe situarse…",
+  "options": [
+   "En el carril interior hasta la salida",
+   "En el carril exterior con antelación y señalizar",
+   "En cualquier carril"
+  ],
+  "correct": 1,
+  "explanation": "La salida se hace desde el carril exterior, señalizando a la derecha."
+ },
+ {
+  "id": 133,
+  "topic": "prioridad",
+  "question": "Está prohibido adelantar en…",
+  "options": [
+   "Rectas con buena visibilidad",
+   "Vías de un solo sentido",
+   "Curvas sin visibilidad"
+  ],
+  "correct": 2,
+  "explanation": "Sin visibilidad suficiente el adelantamiento está prohibido."
+ },
+ {
+  "id": 134,
+  "topic": "prioridad",
+  "question": "Si el vehículo de delante señaliza un giro a la izquierda, puede adelantarle por la derecha…",
+  "options": [
+   "Sí, con precaución si hay espacio",
+   "Solo en autovía",
+   "Nunca"
+  ],
+  "correct": 0,
+  "explanation": "Es uno de los casos permitidos de adelantamiento por la derecha."
+ },
+ {
+  "id": 135,
+  "topic": "prioridad",
+  "question": "En un paso para peatones, un peatón espera en la acera mirando para cruzar. Lo correcto es…",
+  "options": [
+   "Seguir sin reducir",
+   "Reducir y, si inicia el cruce, detenerse",
+   "Tocar el claxon"
+  ],
+  "correct": 1,
+  "explanation": "Hay que anticiparse y ceder el paso cuando cruza."
+ },
+ {
+  "id": 136,
+  "topic": "prioridad",
+  "question": "Al incorporarse desde un camino de tierra a una carretera asfaltada, la prioridad es de…",
+  "options": [
+   "El que llegue primero",
+   "Quien sale del camino",
+   "Los que circulan por la carretera"
+  ],
+  "correct": 2,
+  "explanation": "Quien se incorpora desde una vía sin pavimentar cede el paso."
+ },
+ {
+  "id": 137,
+  "topic": "alcohol",
+  "question": "La tasa de alcohol en sangre máxima para un conductor general es de…",
+  "options": [
+   "0,5 g/l",
+   "0,8 g/l",
+   "0,25 g/l"
+  ],
+  "correct": 0,
+  "explanation": "0,5 g/l en sangre equivalen a 0,25 mg/l en aire espirado."
+ },
+ {
+  "id": 138,
+  "topic": "alcohol",
+  "question": "Conducir con una tasa superior a 0,60 mg/l en aire espirado puede ser…",
+  "options": [
+   "Solo una multa leve",
+   "Delito contra la seguridad vial",
+   "Sanción sin puntos"
+  ],
+  "correct": 1,
+  "explanation": "Superar 0,60 mg/l en aire (1,2 g/l en sangre) es delito."
+ },
+ {
+  "id": 139,
+  "topic": "alcohol",
+  "question": "El alcohol afecta primero a…",
+  "options": [
+   "Solo al equilibrio al bajar del coche",
+   "No afecta hasta tasas altas",
+   "La visión y la percepción del riesgo"
+  ],
+  "correct": 2,
+  "explanation": "Reduce el campo visual y hace subestimar el riesgo."
+ },
+ {
+  "id": 140,
+  "topic": "alcohol",
+  "question": "Programar el navegador o leer mensajes en el móvil conduciendo…",
+  "options": [
+   "Está prohibido y resta 6 puntos",
+   "Solo se sanciona de noche",
+   "Está permitido si es breve"
+  ],
+  "correct": 0,
+  "explanation": "Manipular el móvil al volante: 200 € y 6 puntos."
+ },
+ {
+  "id": 141,
+  "topic": "alcohol",
+  "question": "El manos libres integrado del coche para hablar…",
+  "options": [
+   "Está prohibido",
+   "Está permitido si no se manipula el teléfono",
+   "Solo en ciudad"
+  ],
+  "correct": 1,
+  "explanation": "Se permite el uso sin manos ni auriculares, sin manipular el aparato."
+ },
+ {
+  "id": 142,
+  "topic": "alcohol",
+  "question": "La somnolencia al volante se combate de forma eficaz…",
+  "options": [
+   "Subiendo la radio",
+   "Abriendo la ventanilla",
+   "Parando a dormir una siesta corta"
+  ],
+  "correct": 2,
+  "explanation": "Lo único eficaz es parar y dormir; lo demás son parches."
+ },
+ {
+  "id": 143,
+  "topic": "alcohol",
+  "question": "Conducir tras consumir drogas, aunque no se note efecto…",
+  "options": [
+   "Está prohibido: la mera presencia en el organismo sanciona",
+   "Solo se sanciona si hay accidente",
+   "Está permitido si se conduce despacio"
+  ],
+  "correct": 0,
+  "explanation": "La presencia de drogas en el organismo ya es infracción."
+ },
+ {
+  "id": 144,
+  "topic": "alcohol",
+  "question": "Un pictograma de un triángulo rojo en la caja de un medicamento indica que…",
+  "options": [
+   "Es un medicamento caducado",
+   "Puede afectar a la conducción",
+   "Debe tomarse con comida"
+  ],
+  "correct": 1,
+  "explanation": "Avisa de efectos sobre la capacidad de conducir."
+ },
+ {
+  "id": 145,
+  "topic": "alcohol",
+  "question": "Comer mucho antes de beber alcohol…",
+  "options": [
+   "Permite conducir",
+   "Elimina el alcohol",
+   "Retrasa su absorción pero no evita la tasa"
+  ],
+  "correct": 2,
+  "explanation": "La comida retrasa el pico, pero la tasa acaba llegando."
+ },
+ {
+  "id": 146,
+  "topic": "alcohol",
+  "question": "La prueba de contraste de alcoholemia, si la primera es positiva, se realiza…",
+  "options": [
+   "Pasados al menos 10 minutos",
+   "Inmediatamente",
+   "Al día siguiente"
+  ],
+  "correct": 0,
+  "explanation": "Entre ambas pruebas deben pasar al menos 10 minutos."
+ },
+ {
+  "id": 147,
+  "topic": "alcohol",
+  "question": "El estrés y las prisas al conducir provocan…",
+  "options": [
+   "Mejor concentración",
+   "Conductas de riesgo y menor atención",
+   "Ningún efecto"
+  ],
+  "correct": 1,
+  "explanation": "Aumentan la agresividad y reducen la atención."
+ },
+ {
+  "id": 148,
+  "topic": "alcohol",
+  "question": "Mirar la pantalla del móvil 3 segundos a 90 km/h supone recorrer a ciegas unos…",
+  "options": [
+   "150 metros",
+   "25 metros",
+   "75 metros"
+  ],
+  "correct": 2,
+  "explanation": "A 90 km/h son 25 m/s: en 3 segundos, 75 metros sin mirar."
+ },
+ {
+  "id": 149,
+  "topic": "seguridad",
+  "question": "Desde la reforma de 2026, el cinturón es obligatorio también para…",
+  "options": [
+   "Taxistas y repartidores en poblado",
+   "Solo en carretera",
+   "Nadie más que antes"
+  ],
+  "correct": 0,
+  "explanation": "Se eliminaron las exenciones: taxis, mercancías y autoescuelas también en ciudad."
+ },
+ {
+  "id": 150,
+  "topic": "seguridad",
+  "question": "Un niño de 10 años y 140 cm puede viajar en el asiento delantero…",
+  "options": [
+   "Nunca",
+   "Sí, con cinturón, al superar 135 cm",
+   "Solo en trayectos cortos"
+  ],
+  "correct": 1,
+  "explanation": "Por encima de 135 cm puede usar el cinturón de adulto; delante, con esa estatura, sí."
+ },
+ {
+  "id": 151,
+  "topic": "seguridad",
+  "question": "La sillita infantil a contramarcha es más segura porque…",
+  "options": [
+   "Ocupa menos",
+   "El niño ve mejor",
+   "Protege cabeza, cuello y columna en un impacto frontal"
+  ],
+  "correct": 2,
+  "explanation": "Reparte la fuerza del impacto por la espalda y protege el cuello."
+ },
+ {
+  "id": 152,
+  "topic": "seguridad",
+  "question": "Si el airbag del acompañante está activado y se coloca una sillita a contramarcha delante…",
+  "options": [
+   "Es muy peligroso: debe desactivarse el airbag",
+   "Solo si el niño es pequeño",
+   "No pasa nada"
+  ],
+  "correct": 0,
+  "explanation": "El airbag al desplegarse golpearía la sillita; hay que desactivarlo."
+ },
+ {
+  "id": 153,
+  "topic": "seguridad",
+  "question": "La distancia correcta al volante con los brazos permite que las muñecas…",
+  "options": [
+   "No lleguen al volante",
+   "Apoyen sobre la parte superior del aro con la espalda pegada",
+   "Queden muy flexionadas"
+  ],
+  "correct": 1,
+  "explanation": "Es la referencia para una postura segura y con control."
+ },
+ {
+  "id": 154,
+  "topic": "seguridad",
+  "question": "El reposacabezas mal regulado (muy bajo) puede provocar…",
+  "options": [
+   "Solo incomodidad",
+   "Nada importante",
+   "Lesiones cervicales graves en un alcance"
+  ],
+  "correct": 2,
+  "explanation": "Debe quedar a la altura de la cabeza, no del cuello."
+ },
+ {
+  "id": 155,
+  "topic": "seguridad",
+  "question": "La baliza V-16 conectada debe colocarse…",
+  "options": [
+   "En la parte más alta del vehículo, sin salir si es posible",
+   "En el suelo junto a la rueda",
+   "A 50 metros detrás"
+  ],
+  "correct": 0,
+  "explanation": "Se coloca en el techo desde dentro, sin caminar por la calzada."
+ },
+ {
+  "id": 156,
+  "topic": "seguridad",
+  "question": "Desde el 1 de enero de 2026, para señalizar un vehículo inmovilizado en España es válido…",
+  "options": [
+   "Solo los triángulos",
+   "Solo la V-16 conectada homologada",
+   "Cualquier luz intermitente"
+  ],
+  "correct": 1,
+  "explanation": "La V-16 conectada es el único dispositivo legal; los triángulos ya no valen."
+ },
+ {
+  "id": 157,
+  "topic": "seguridad",
+  "question": "La V-16 conectada, al activarse, comunica la posición a…",
+  "options": [
+   "El taller más cercano",
+   "La aseguradora",
+   "La plataforma DGT 3.0"
+  ],
+  "correct": 2,
+  "explanation": "Envía la ubicación a la DGT para avisar a otros conductores."
+ },
+ {
+  "id": 158,
+  "topic": "seguridad",
+  "question": "El chaleco reflectante debe ponerse…",
+  "options": [
+   "Antes de bajar del vehículo",
+   "Solo de noche",
+   "Al bajar del coche"
+  ],
+  "correct": 0,
+  "explanation": "Hay que ponérselo dentro, antes de salir a la calzada."
+ },
+ {
+  "id": 159,
+  "topic": "seguridad",
+  "question": "En una frenada de emergencia con ABS debe…",
+  "options": [
+   "Bombear el pedal",
+   "Pisar a fondo y mantener, pudiendo girar el volante",
+   "Soltar el pedal si vibra"
+  ],
+  "correct": 1,
+  "explanation": "El ABS permite frenar a fondo y seguir dirigiendo el coche."
+ },
+ {
+  "id": 160,
+  "topic": "seguridad",
+  "question": "El control de estabilidad (ESP) ayuda a…",
+  "options": [
+   "Aparcar mejor",
+   "Ahorrar combustible",
+   "Mantener la trayectoria en situaciones críticas"
+  ],
+  "correct": 2,
+  "explanation": "Corrige derrapes frenando ruedas de forma selectiva."
+ },
+ {
+  "id": 161,
+  "topic": "alumbrado",
+  "question": "La luz diurna de circulación (DRL) sustituye a la de cruce…",
+  "options": [
+   "No cuando es obligatorio llevar la de cruce (túnel, lluvia…)",
+   "Solo en ciudad",
+   "Siempre"
+  ],
+  "correct": 0,
+  "explanation": "La DRL no basta cuando la norma exige luz de cruce, y no enciende las traseras."
+ },
+ {
+  "id": 162,
+  "topic": "alumbrado",
+  "question": "Al circular por un carril reversible debe llevar encendida…",
+  "options": [
+   "La luz de posición",
+   "La luz de cruce, también de día",
+   "La antiniebla"
+  ],
+  "correct": 1,
+  "explanation": "En carriles reversibles, adicionales o de sentido contrario: cruce obligatoria."
+ },
+ {
+  "id": 163,
+  "topic": "alumbrado",
+  "question": "La luz antiniebla delantera puede usarse…",
+  "options": [
+   "Siempre de noche",
+   "Solo con niebla",
+   "Con lluvia intensa, niebla, nieve o nubes de polvo o humo"
+  ],
+  "correct": 2,
+  "explanation": "La delantera tiene más supuestos que la trasera."
+ },
+ {
+  "id": 164,
+  "topic": "alumbrado",
+  "question": "Si deslumbra a otro conductor con la luz larga debe…",
+  "options": [
+   "Cambiar a cruce de inmediato",
+   "Apagar todas las luces",
+   "Mantenerla"
+  ],
+  "correct": 0,
+  "explanation": "Hay que pasar a cruce en cuanto se pueda deslumbrar."
+ },
+ {
+  "id": 165,
+  "topic": "alumbrado",
+  "question": "Las luces de emergencia (warning) se usan para…",
+  "options": [
+   "Aparcar en doble fila",
+   "Señalizar una avería o una frenada brusca por retención",
+   "Circular más rápido"
+  ],
+  "correct": 1,
+  "explanation": "No autorizan a estacionar mal; avisan de un peligro."
+ },
+ {
+  "id": 166,
+  "topic": "alumbrado",
+  "question": "De noche, en una vía urbana insuficientemente iluminada, debe circular con…",
+  "options": [
+   "Larga siempre",
+   "Posición",
+   "Cruce"
+  ],
+  "correct": 2,
+  "explanation": "En poblado, de noche, luz de cruce."
+ },
+ {
+  "id": 167,
+  "topic": "alumbrado",
+  "question": "El alumbrado de la placa de matrícula debe permitir leerla a…",
+  "options": [
+   "20 metros",
+   "50 metros",
+   "5 metros"
+  ],
+  "correct": 0,
+  "explanation": "La matrícula trasera debe ser legible a 20 metros."
+ },
+ {
+  "id": 168,
+  "topic": "alumbrado",
+  "question": "Si circula de día con lluvia que reduce mucho la visibilidad debe encender…",
+  "options": [
+   "Solo posición",
+   "Cruce",
+   "Antiniebla trasera siempre"
+  ],
+  "correct": 1,
+  "explanation": "Con lluvia intensa, luz de cruce; la antiniebla trasera solo si la visibilidad es muy reducida."
+ },
+ {
+  "id": 169,
+  "topic": "alumbrado",
+  "question": "Las luces de posición deben ir encendidas…",
+  "options": [
+   "Solo al aparcar",
+   "Solas, sin ninguna otra",
+   "Siempre que se use cruce, larga o antiniebla"
+  ],
+  "correct": 2,
+  "explanation": "Acompañan al resto del alumbrado obligatorio."
+ },
+ {
+  "id": 170,
+  "topic": "alumbrado",
+  "question": "Al inmovilizar el coche de noche en el arcén de una carretera sin iluminar debe dejar…",
+  "options": [
+   "Las luces de posición",
+   "La luz larga",
+   "Ninguna luz"
+  ],
+  "correct": 0,
+  "explanation": "Posición encendida para ser visible, además de la V-16."
+ },
+ {
+  "id": 171,
+  "topic": "alumbrado",
+  "question": "Un vehículo que circula de noche con una sola luz de cruce…",
+  "options": [
+   "Puede seguir sin problema",
+   "Debe repararla cuanto antes; puede ser sancionado",
+   "Solo se sanciona en autovía"
+  ],
+  "correct": 1,
+  "explanation": "Circular con el alumbrado defectuoso es sancionable."
+ },
+ {
+  "id": 172,
+  "topic": "alumbrado",
+  "question": "La luz de marcha atrás se enciende…",
+  "options": [
+   "Solo de noche",
+   "Manualmente con un interruptor",
+   "Automáticamente al meter la marcha atrás"
+  ],
+  "correct": 2,
+  "explanation": "Se activa sola al engranar la marcha atrás y es blanca."
+ },
+ {
+  "id": 173,
+  "topic": "estacionamiento",
+  "question": "Está prohibido estacionar a menos de… de un paso para peatones.",
+  "options": [
+   "5 metros",
+   "10 metros",
+   "3 metros"
+  ],
+  "correct": 0,
+  "explanation": "No se puede estacionar a menos de 5 metros de pasos peatonales y esquinas."
+ },
+ {
+  "id": 174,
+  "topic": "estacionamiento",
+  "question": "Parar en un carril bus en hora punta…",
+  "options": [
+   "Está permitido un minuto",
+   "Está prohibido",
+   "Solo con warning"
+  ],
+  "correct": 1,
+  "explanation": "La parada en carril reservado está prohibida."
+ },
+ {
+  "id": 175,
+  "topic": "estacionamiento",
+  "question": "Al estacionar en batería marcha atrás se gana…",
+  "options": [
+   "Rapidez al llegar",
+   "Nada",
+   "Visibilidad y seguridad al salir"
+  ],
+  "correct": 2,
+  "explanation": "Salir de frente es más seguro que salir marcha atrás."
+ },
+ {
+  "id": 176,
+  "topic": "estacionamiento",
+  "question": "Estacionar sobre la acera está…",
+  "options": [
+   "Prohibido, salvo señalización que lo autorice",
+   "Permitido de noche",
+   "Permitido si queda paso"
+  ],
+  "correct": 0,
+  "explanation": "La acera es para peatones; solo si una señal lo permite."
+ },
+ {
+  "id": 177,
+  "topic": "estacionamiento",
+  "question": "La grúa puede retirar su vehículo si…",
+  "options": [
+   "Está bien aparcado",
+   "Obstaculiza gravemente la circulación o está en lugar prohibido",
+   "Lleva más de una hora aparcado"
+  ],
+  "correct": 1,
+  "explanation": "La retirada procede en estacionamientos que obstaculizan o están prohibidos."
+ },
+ {
+  "id": 178,
+  "topic": "estacionamiento",
+  "question": "Al estacionar en una calle en pendiente con bordillo, las ruedas delanteras deben girarse…",
+  "options": [
+   "Rectas siempre",
+   "Hacia la calzada",
+   "Hacia el bordillo"
+  ],
+  "correct": 2,
+  "explanation": "Si el coche se mueve, el bordillo lo frena."
+ },
+ {
+  "id": 179,
+  "topic": "estacionamiento",
+  "question": "Una autocaravana estacionada no puede…",
+  "options": [
+   "Extender elementos fuera de su perímetro ni verter fluidos",
+   "Pasar la noche dentro",
+   "Estar aparcada como un turismo"
+  ],
+  "correct": 0,
+  "explanation": "Desde 2026: sin desplegar elementos, sobre los neumáticos y sin vertidos."
+ },
+ {
+  "id": 180,
+  "topic": "estacionamiento",
+  "question": "El distintivo de movilidad reducida permite estacionar en plazas reservadas…",
+  "options": [
+   "A cualquiera que lo lleve en el coche",
+   "Solo cuando viaja la persona titular",
+   "Solo de día"
+  ],
+  "correct": 1,
+  "explanation": "Debe viajar la persona con discapacidad titular de la tarjeta."
+ },
+ {
+  "id": 181,
+  "topic": "estacionamiento",
+  "question": "Parar para que suba un pasajero en un paso para peatones…",
+  "options": [
+   "Solo con warning",
+   "Está permitido si es rápido",
+   "Está prohibido"
+  ],
+  "correct": 2,
+  "explanation": "En pasos peatonales no se puede parar ni estacionar."
+ },
+ {
+  "id": 182,
+  "topic": "estacionamiento",
+  "question": "Al abrir la puerta en una calle con carril bici debe…",
+  "options": [
+   "Comprobar que no viene ningún ciclista",
+   "Tocar el claxon",
+   "Abrir rápido"
+  ],
+  "correct": 0,
+  "explanation": "Abrir sin mirar es causa frecuente de atropellos a ciclistas."
+ },
+ {
+  "id": 183,
+  "topic": "estacionamiento",
+  "question": "Estacionar en un vado señalizado…",
+  "options": [
+   "Está permitido de noche",
+   "Está prohibido",
+   "Solo si no hay coche dentro"
+  ],
+  "correct": 1,
+  "explanation": "El vado reserva la entrada y salida de vehículos."
+ },
+ {
+  "id": 184,
+  "topic": "estacionamiento",
+  "question": "Antes de abandonar el vehículo estacionado debe…",
+  "options": [
+   "Dejar las llaves puestas",
+   "Dejarlo en punto muerto",
+   "Parar el motor, freno de mano y marcha metida o P"
+  ],
+  "correct": 2,
+  "explanation": "Hay que asegurar que no se mueva ni puedan usarlo terceros."
+ },
+ {
+  "id": 185,
+  "topic": "documentacion",
+  "question": "La edad mínima para obtener el permiso B es de…",
+  "options": [
+   "18 años",
+   "21 años",
+   "16 años"
+  ],
+  "correct": 0,
+  "explanation": "El permiso B exige 18 años cumplidos."
+ },
+ {
+  "id": 186,
+  "topic": "documentacion",
+  "question": "Con el permiso B y 2 años de antigüedad puede conducir una moto de…",
+  "options": [
+   "Cualquier cilindrada",
+   "Hasta 125 cc, solo en España",
+   "Ninguna"
+  ],
+  "correct": 1,
+  "explanation": "Equivalencia A1 solo en territorio español tras 2 años de B."
+ },
+ {
+  "id": 187,
+  "topic": "documentacion",
+  "question": "El permiso B permite llevar remolque si el conjunto no supera…",
+  "options": [
+   "4.250 kg siempre",
+   "2.500 kg de MMA",
+   "3.500 kg de MMA"
+  ],
+  "correct": 2,
+  "explanation": "Conjunto hasta 3.500 kg; con remolque ligero puede llegar a 4.250 kg en ciertos casos."
+ },
+ {
+  "id": 188,
+  "topic": "documentacion",
+  "question": "Conducir con el permiso caducado supone…",
+  "options": [
+   "Sanción económica, sin pérdida de puntos",
+   "Pérdida de 6 puntos",
+   "Nada si se renueva pronto"
+  ],
+  "correct": 0,
+  "explanation": "Es infracción grave con multa, pero no resta puntos."
+ },
+ {
+  "id": 189,
+  "topic": "documentacion",
+  "question": "La ITV de un turismo de más de 10 años es…",
+  "options": [
+   "Cada 2 años",
+   "Anual",
+   "Cada 6 meses"
+  ],
+  "correct": 1,
+  "explanation": "A partir de 10 años, inspección anual."
+ },
+ {
+  "id": 190,
+  "topic": "documentacion",
+  "question": "Circular sin ITV en vigor puede suponer…",
+  "options": [
+   "Pérdida de puntos",
+   "Solo un aviso",
+   "Multa e inmovilización si es desfavorable"
+  ],
+  "correct": 2,
+  "explanation": "Sin ITV: multa; con resultado desfavorable no se puede circular salvo al taller."
+ },
+ {
+  "id": 191,
+  "topic": "documentacion",
+  "question": "El seguro obligatorio cubre…",
+  "options": [
+   "Los daños causados a terceros",
+   "Las multas",
+   "Los daños de su propio coche"
+  ],
+  "correct": 0,
+  "explanation": "La responsabilidad civil frente a terceros es lo obligatorio."
+ },
+ {
+  "id": 192,
+  "topic": "documentacion",
+  "question": "No identificar al conductor cuando la Administración lo requiere…",
+  "options": [
+   "No tiene consecuencias",
+   "Es infracción muy grave con multa elevada",
+   "Resta 2 puntos"
+  ],
+  "correct": 1,
+  "explanation": "El titular debe identificar al conductor; no hacerlo se sanciona fuerte."
+ },
+ {
+  "id": 193,
+  "topic": "documentacion",
+  "question": "Los puntos se recuperan automáticamente tras…",
+  "options": [
+   "5 años",
+   "1 año sin infracciones",
+   "2 años sin infracciones que resten puntos (3 si fueron muy graves)"
+  ],
+  "correct": 2,
+  "explanation": "Dos años sin perder puntos devuelven el saldo inicial; tres si la infracción fue muy grave."
+ },
+ {
+  "id": 194,
+  "topic": "documentacion",
+  "question": "Un curso de sensibilización permite recuperar hasta…",
+  "options": [
+   "6 puntos",
+   "Todos",
+   "2 puntos"
+  ],
+  "correct": 0,
+  "explanation": "Los cursos de recuperación parcial devuelven hasta 6 puntos."
+ },
+ {
+  "id": 195,
+  "topic": "documentacion",
+  "question": "La placa de matrícula debe estar…",
+  "options": [
+   "Solo detrás",
+   "Delante y detrás, legible y sin manipular",
+   "Donde se quiera"
+  ],
+  "correct": 1,
+  "explanation": "Ambas placas, en buen estado y sin elementos que las tapen."
+ },
+ {
+  "id": 196,
+  "topic": "documentacion",
+  "question": "Conducir un vehículo sin la autorización del propietario…",
+  "options": [
+   "Solo se sanciona si hay accidente",
+   "Está permitido entre familiares",
+   "Puede ser delito o infracción según el caso"
+  ],
+  "correct": 2,
+  "explanation": "Usar un vehículo ajeno sin permiso tiene consecuencias penales o administrativas."
+ },
+ {
+  "id": 197,
+  "topic": "auxilios",
+  "question": "Si un herido sangra mucho por una pierna y la compresión no basta, el torniquete…",
+  "options": [
+   "Puede aplicarse como último recurso anotando la hora",
+   "Debe aflojarse cada 5 minutos",
+   "Está prohibido siempre"
+  ],
+  "correct": 0,
+  "explanation": "Solo si la hemorragia amenaza la vida y no cede; anotar la hora de colocación."
+ },
+ {
+  "id": 198,
+  "topic": "auxilios",
+  "question": "A una persona con una fractura abierta debe…",
+  "options": [
+   "Colocar el hueso en su sitio",
+   "Inmovilizar sin mover el hueso y cubrir la herida",
+   "Aplicar hielo directamente"
+  ],
+  "correct": 1,
+  "explanation": "No se debe manipular la fractura; cubrir e inmovilizar."
+ },
+ {
+  "id": 199,
+  "topic": "auxilios",
+  "question": "Si hay un herido atrapado y el coche empieza a arder…",
+  "options": [
+   "Echar agua sobre el motor",
+   "Esperar a los bomberos sin hacer nada",
+   "Intentar sacarlo si se puede sin riesgo grave"
+  ],
+  "correct": 2,
+  "explanation": "El peligro inminente justifica moverlo con cuidado."
+ },
+ {
+  "id": 200,
+  "topic": "auxilios",
+  "question": "La posición lateral de seguridad se usa con heridos…",
+  "options": [
+   "Inconscientes que respiran",
+   "Que no respiran",
+   "Conscientes con dolor"
+  ],
+  "correct": 0,
+  "explanation": "Inconsciente que respira: de lado para que no se ahogue."
+ },
+ {
+  "id": 201,
+  "topic": "auxilios",
+  "question": "En la RCP de un adulto, las compresiones deben hacerse a un ritmo de…",
+  "options": [
+   "60 por minuto",
+   "100-120 por minuto",
+   "180 por minuto"
+  ],
+  "correct": 1,
+  "explanation": "Entre 100 y 120 compresiones por minuto, en el centro del pecho."
+ },
+ {
+  "id": 202,
+  "topic": "auxilios",
+  "question": "Si dispone de un desfibrilador (DEA) ante una parada cardíaca debe…",
+  "options": [
+   "Solo usarlo personal sanitario",
+   "Esperar a la ambulancia",
+   "Usarlo siguiendo sus instrucciones de voz"
+  ],
+  "correct": 2,
+  "explanation": "El DEA guía por voz y está pensado para cualquier persona."
+ },
+ {
+  "id": 203,
+  "topic": "auxilios",
+  "question": "A un herido con síntomas de shock (pálido, frío, sudoroso) conviene…",
+  "options": [
+   "Tumbarlo, abrigarlo y elevarle las piernas si no hay fracturas",
+   "Sentarlo y darle café",
+   "Darle agua"
+  ],
+  "correct": 0,
+  "explanation": "Tumbado y abrigado; nada por la boca."
+ },
+ {
+  "id": 204,
+  "topic": "auxilios",
+  "question": "Si un motorista accidentado respira pero está inconsciente, el casco…",
+  "options": [
+   "Se quita siempre",
+   "No se quita salvo que impida respirar o hacer RCP",
+   "Se quita entre dos personas siempre"
+  ],
+  "correct": 1,
+  "explanation": "Solo se retira si es imprescindible para la vía aérea."
+ },
+ {
+  "id": 205,
+  "topic": "auxilios",
+  "question": "Ante un accidente con mercancías peligrosas (panel naranja) debe…",
+  "options": [
+   "Mover la carga",
+   "Acercarse a ayudar sin más",
+   "Alejarse, avisar al 112 e indicar el número del panel"
+  ],
+  "correct": 2,
+  "explanation": "Informar del panel naranja y mantener distancia de seguridad."
+ },
+ {
+  "id": 206,
+  "topic": "auxilios",
+  "question": "Si presencia un accidente y hay ya gente ayudando, debe…",
+  "options": [
+   "Seguir si su parada crea más peligro o no aporta ayuda",
+   "Tocar el claxon",
+   "Parar igualmente en el arcén"
+  ],
+  "correct": 0,
+  "explanation": "No hay que crear un segundo peligro si la ayuda está cubierta."
+ },
+ {
+  "id": 207,
+  "topic": "auxilios",
+  "question": "Al llamar al 112, lo primero que debe comunicar es…",
+  "options": [
+   "Su nombre completo",
+   "El lugar exacto del accidente",
+   "La marca de su coche"
+  ],
+  "correct": 1,
+  "explanation": "La localización permite enviar ayuda aunque se corte la llamada."
+ },
+ {
+  "id": 208,
+  "topic": "auxilios",
+  "question": "Un herido con un objeto clavado en el abdomen…",
+  "options": [
+   "Debe empujarse hacia dentro",
+   "Debe retirarse el objeto",
+   "No debe retirarse; hay que fijarlo y esperar ayuda"
+  ],
+  "correct": 2,
+  "explanation": "Retirarlo puede provocar una hemorragia mayor."
+ },
+ {
+  "id": 209,
+  "topic": "medioambiente",
+  "question": "La etiqueta ambiental Cero de la DGT corresponde a…",
+  "options": [
+   "Eléctricos e híbridos enchufables de gran autonomía",
+   "Coches de gasolina Euro 6",
+   "Coches diésel nuevos"
+  ],
+  "correct": 0,
+  "explanation": "Cero emisiones: eléctricos y PHEV con autonomía eléctrica suficiente."
+ },
+ {
+  "id": 210,
+  "topic": "medioambiente",
+  "question": "Las zonas de bajas emisiones (ZBE) restringen el acceso según…",
+  "options": [
+   "El color del coche",
+   "La etiqueta ambiental",
+   "La antigüedad del conductor"
+  ],
+  "correct": 1,
+  "explanation": "El acceso depende del distintivo ambiental del vehículo."
+ },
+ {
+  "id": 211,
+  "topic": "medioambiente",
+  "question": "Mantener una velocidad constante y anticiparse al tráfico…",
+  "options": [
+   "No influye",
+   "Aumenta el consumo",
+   "Reduce consumo y emisiones"
+  ],
+  "correct": 2,
+  "explanation": "Evitar acelerones y frenazos ahorra combustible."
+ },
+ {
+  "id": 212,
+  "topic": "medioambiente",
+  "question": "Circular con las ventanillas bajadas a alta velocidad…",
+  "options": [
+   "Aumenta la resistencia y el consumo",
+   "No influye",
+   "Ahorra combustible"
+  ],
+  "correct": 0,
+  "explanation": "A velocidad alta es mejor el aire acondicionado moderado."
+ },
+ {
+  "id": 213,
+  "topic": "medioambiente",
+  "question": "El mantenimiento al día (filtros, aceite, bujías) influye en…",
+  "options": [
+   "Solo en la ITV",
+   "Consumo y emisiones",
+   "Nada"
+  ],
+  "correct": 1,
+  "explanation": "Un motor bien mantenido consume y contamina menos."
+ },
+ {
+  "id": 214,
+  "topic": "medioambiente",
+  "question": "Compartir coche o usar transporte público en ciudad…",
+  "options": [
+   "Solo ahorra dinero",
+   "No afecta a las emisiones",
+   "Reduce emisiones por persona"
+  ],
+  "correct": 2,
+  "explanation": "Menos vehículos, menos emisiones por viajero."
+ },
+ {
+  "id": 215,
+  "topic": "medioambiente",
+  "question": "Apagar el motor en paradas largas (más de un minuto)…",
+  "options": [
+   "Ahorra combustible",
+   "Está prohibido",
+   "Daña el motor"
+  ],
+  "correct": 0,
+  "explanation": "En paradas prolongadas conviene apagar; el start-stop lo automatiza."
+ },
+ {
+  "id": 216,
+  "topic": "medioambiente",
+  "question": "Los neumáticos con baja resistencia a la rodadura…",
+  "options": [
+   "Son menos seguros siempre",
+   "Ayudan a reducir el consumo",
+   "Solo sirven en verano"
+  ],
+  "correct": 1,
+  "explanation": "Están diseñados para consumir menos manteniendo la seguridad."
+ },
+ {
+  "id": 217,
+  "topic": "medioambiente",
+  "question": "Conducir con marchas cortas a altas revoluciones…",
+  "options": [
+   "Protege el motor",
+   "Ahorra combustible",
+   "Aumenta consumo y ruido"
+  ],
+  "correct": 2,
+  "explanation": "Conviene cambiar pronto a marchas largas sin forzar."
+ },
+ {
+  "id": 218,
+  "topic": "medioambiente",
+  "question": "La conducción eficiente en bajadas recomienda…",
+  "options": [
+   "Marcha metida sin acelerar (freno motor)",
+   "Acelerar para coger impulso",
+   "Punto muerto"
+  ],
+  "correct": 0,
+  "explanation": "Con marcha metida y sin acelerar, el consumo es prácticamente cero."
+ },
+ {
+  "id": 219,
+  "topic": "medioambiente",
+  "question": "Un coche eléctrico en ciudad emite…",
+  "options": [
+   "Lo mismo que uno de gasolina",
+   "Sin emisiones locales por el escape",
+   "Más CO2"
+  ],
+  "correct": 1,
+  "explanation": "No tiene emisiones directas en uso urbano."
+ },
+ {
+  "id": 220,
+  "topic": "medioambiente",
+  "question": "Revisar la presión de los neumáticos cada mes ayuda a…",
+  "options": [
+   "Nada",
+   "Solo a pasar la ITV",
+   "Seguridad, consumo y duración del neumático"
+  ],
+  "correct": 2,
+  "explanation": "La presión correcta mejora agarre, consumo y desgaste."
+ },
+ {
+  "id": 221,
+  "topic": "mecanica",
+  "question": "El nivel de aceite del motor debe comprobarse…",
+  "options": [
+   "En frío o tras unos minutos parado, en llano",
+   "Solo en el taller",
+   "Con el motor caliente y en marcha"
+  ],
+  "correct": 0,
+  "explanation": "En superficie plana y con el motor parado unos minutos."
+ },
+ {
+  "id": 222,
+  "topic": "mecanica",
+  "question": "Si el testigo de la batería se enciende en marcha, probablemente falla…",
+  "options": [
+   "El embrague",
+   "El alternador o su correa",
+   "El radiador"
+  ],
+  "correct": 1,
+  "explanation": "Indica que la batería no se está cargando."
+ },
+ {
+  "id": 223,
+  "topic": "mecanica",
+  "question": "El líquido de frenos debe cambiarse porque…",
+  "options": [
+   "Se ensucia de polvo",
+   "Se evapora",
+   "Absorbe humedad y pierde eficacia"
+  ],
+  "correct": 2,
+  "explanation": "Es higroscópico: con agua baja su punto de ebullición."
+ },
+ {
+  "id": 224,
+  "topic": "mecanica",
+  "question": "Si el pedal de freno se hunde hasta el fondo, puede haber…",
+  "options": [
+   "Un fallo en el circuito hidráulico",
+   "Demasiado líquido",
+   "El ABS activado"
+  ],
+  "correct": 0,
+  "explanation": "Es síntoma grave: hay que detenerse con seguridad y pedir asistencia."
+ },
+ {
+  "id": 225,
+  "topic": "mecanica",
+  "question": "Los amortiguadores en mal estado aumentan…",
+  "options": [
+   "El consumo solamente",
+   "La distancia de frenado y la inestabilidad",
+   "La velocidad punta"
+  ],
+  "correct": 1,
+  "explanation": "La rueda rebota y pierde contacto con el suelo."
+ },
+ {
+  "id": 226,
+  "topic": "mecanica",
+  "question": "El dibujo del neumático sirve principalmente para…",
+  "options": [
+   "Decorar",
+   "Hacer ruido",
+   "Evacuar el agua y mantener el agarre"
+  ],
+  "correct": 2,
+  "explanation": "Los surcos evacuan el agua y evitan el aquaplaning."
+ },
+ {
+  "id": 227,
+  "topic": "mecanica",
+  "question": "Montar neumáticos de invierno es obligatorio cuando lo indica…",
+  "options": [
+   "La señal correspondiente o las condiciones de nieve",
+   "El taller",
+   "El calendario"
+  ],
+  "correct": 0,
+  "explanation": "Con nieve o señal R-412b; las cadenas son la alternativa en algunos casos."
+ },
+ {
+  "id": 228,
+  "topic": "mecanica",
+  "question": "Las cadenas para nieve se montan en…",
+  "options": [
+   "Las ruedas traseras siempre",
+   "Las ruedas motrices",
+   "Las cuatro ruedas"
+  ],
+  "correct": 1,
+  "explanation": "En el eje que tracciona; en un tracción delantera, delante."
+ },
+ {
+  "id": 229,
+  "topic": "mecanica",
+  "question": "Si la temperatura del motor sube a la zona roja debe…",
+  "options": [
+   "Echar agua fría de golpe",
+   "Seguir hasta casa",
+   "Parar en lugar seguro y no abrir el tapón en caliente"
+  ],
+  "correct": 2,
+  "explanation": "Abrir el circuito en caliente puede causar quemaduras graves."
+ },
+ {
+  "id": 230,
+  "topic": "mecanica",
+  "question": "El embrague se desgasta prematuramente si…",
+  "options": [
+   "Se mantiene el pie apoyado en el pedal",
+   "Se usa el freno de mano en cuestas",
+   "Se cambia de marcha con suavidad"
+  ],
+  "correct": 0,
+  "explanation": "Apoyar el pie hace que patine y se caliente."
+ },
+ {
+  "id": 231,
+  "topic": "mecanica",
+  "question": "Una vibración en el volante a cierta velocidad suele indicar…",
+  "options": [
+   "Presión alta en un neumático",
+   "Ruedas desequilibradas",
+   "Falta de gasolina"
+  ],
+  "correct": 1,
+  "explanation": "El equilibrado de ruedas corrige esas vibraciones."
+ },
+ {
+  "id": 232,
+  "topic": "mecanica",
+  "question": "Si el coche se desvía hacia un lado al frenar, puede deberse a…",
+  "options": [
+   "El viento siempre",
+   "La radio encendida",
+   "Un freno que actúa más que el otro"
+  ],
+  "correct": 2,
+  "explanation": "Un desequilibrio de frenado es un fallo a revisar."
+ },
+ {
+  "id": 233,
+  "topic": "mecanica",
+  "question": "El filtro de aire sucio provoca…",
+  "options": [
+   "Mayor consumo y pérdida de potencia",
+   "Mejor refrigeración",
+   "Mayor potencia"
+  ],
+  "correct": 0,
+  "explanation": "El motor respira peor y consume más."
+ },
+ {
+  "id": 234,
+  "topic": "mecanica",
+  "question": "Antes de un viaje largo conviene revisar…",
+  "options": [
+   "Solo el combustible",
+   "Neumáticos, niveles, luces y limpiaparabrisas",
+   "La tapicería"
+  ],
+  "correct": 1,
+  "explanation": "Revisión básica de seguridad antes de salir."
+ },
+ {
+  "id": 235,
+  "topic": "mecanica",
+  "question": "Si se pincha una rueda en carretera, la rueda de repuesto temporal («galleta») permite circular…",
+  "options": [
+   "Solo por ciudad",
+   "Sin límite",
+   "A velocidad reducida (suele ser 80 km/h) y pocos kilómetros"
+  ],
+  "correct": 2,
+  "explanation": "Es de uso temporal y limitado; hay que reparar la original cuanto antes."
+ },
+ {
+  "id": 236,
+  "topic": "mecanica",
+  "question": "El kit antipinchazos con espuma no sirve si…",
+  "options": [
+   "El neumático está rajado o destrozado",
+   "Es de noche",
+   "El pinchazo es en la banda de rodadura"
+  ],
+  "correct": 0,
+  "explanation": "Solo repara pinchazos pequeños en la banda de rodadura."
+ },
+ {
+  "id": 237,
+  "topic": "mecanica",
+  "question": "Los limpiaparabrisas que dejan franjas sin limpiar deben…",
+  "options": [
+   "Usarse igual",
+   "Sustituirse las escobillas",
+   "Limpiarse con gasolina"
+  ],
+  "correct": 1,
+  "explanation": "Unas escobillas en mal estado reducen la visibilidad con lluvia."
+ },
+ {
+  "id": 238,
+  "topic": "mecanica",
+  "question": "El nivel del líquido refrigerante bajo puede causar…",
+  "options": [
+   "Mejor rendimiento",
+   "Nada",
+   "Sobrecalentamiento del motor"
+  ],
+  "correct": 2,
+  "explanation": "Sin refrigerante el motor se sobrecalienta y puede griparse."
+ },
+ {
+  "id": 239,
+  "topic": "mecanica",
+  "question": "Al cambiar una rueda, los tornillos deben apretarse…",
+  "options": [
+   "En cruz, progresivamente",
+   "Solo con la mano",
+   "De uno en uno hasta el final"
+  ],
+  "correct": 0,
+  "explanation": "El apriete en cruz asienta la rueda de forma uniforme."
+ },
+ {
+  "id": 240,
+  "topic": "mecanica",
+  "question": "El testigo amarillo de avería del motor (check engine) indica…",
+  "options": [
+   "Parar inmediatamente siempre",
+   "Una avería a revisar pronto en el taller",
+   "Que falta combustible"
+  ],
+  "correct": 1,
+  "explanation": "Amarillo: precaución y revisión; rojo: parar."
+ },
+ {
+  "id": 241,
+  "topic": "transporte",
+  "question": "La carga en el techo debe colocarse…",
+  "options": [
+   "Suelta para que se acomode",
+   "Lo más alta posible",
+   "Centrada, bien sujeta y sin superar la masa autorizada"
+  ],
+  "correct": 2,
+  "explanation": "Bien repartida y fijada; afecta a la estabilidad."
+ },
+ {
+  "id": 242,
+  "topic": "transporte",
+  "question": "La carga no puede sobresalir por delante del vehículo…",
+  "options": [
+   "En ningún caso en un turismo",
+   "Hasta 1 metro",
+   "Hasta 2 metros"
+  ],
+  "correct": 0,
+  "explanation": "En vehículos no destinados a mercancías, nada por delante."
+ },
+ {
+  "id": 243,
+  "topic": "transporte",
+  "question": "En un turismo, la carga puede sobresalir por detrás hasta…",
+  "options": [
+   "Nada",
+   "El 10 % de la longitud del vehículo",
+   "1 metro siempre"
+  ],
+  "correct": 1,
+  "explanation": "Hasta el 10 % de la longitud; si es indivisible, el 15 %."
+ },
+ {
+  "id": 244,
+  "topic": "transporte",
+  "question": "Si la carga sobresale por detrás debe señalizarse con…",
+  "options": [
+   "Las luces de emergencia",
+   "Un trapo cualquiera",
+   "La señal V-20 (panel de franjas rojas y blancas)"
+  ],
+  "correct": 2,
+  "explanation": "El panel V-20 es obligatorio para cargas que sobresalen."
+ },
+ {
+  "id": 245,
+  "topic": "transporte",
+  "question": "Llevar objetos sueltos en la bandeja trasera es peligroso porque…",
+  "options": [
+   "En un frenazo salen proyectados",
+   "Tapan la matrícula",
+   "Hacen ruido"
+  ],
+  "correct": 0,
+  "explanation": "Un objeto suelto se convierte en proyectil en un impacto."
+ },
+ {
+  "id": 246,
+  "topic": "transporte",
+  "question": "El número máximo de ocupantes de un turismo es…",
+  "options": [
+   "El que quepa",
+   "El que figura en la ficha técnica",
+   "Cinco siempre"
+  ],
+  "correct": 1,
+  "explanation": "No puede superarse el número de plazas autorizado."
+ },
+ {
+  "id": 247,
+  "topic": "transporte",
+  "question": "Un menor puede viajar en motocicleta como pasajero a partir de…",
+  "options": [
+   "5 años",
+   "16 años",
+   "7 años con conductor autorizado, o 12 en general"
+  ],
+  "correct": 2,
+  "explanation": "Desde los 12 años; desde los 7 si conduce su padre, madre o tutor autorizado."
+ },
+ {
+  "id": 248,
+  "topic": "transporte",
+  "question": "En un autobús escolar detenido con las luces de emergencia, al cruzarse con él debe…",
+  "options": [
+   "Reducir la velocidad y extremar la precaución",
+   "Detenerse siempre",
+   "Pasar rápido"
+  ],
+  "correct": 0,
+  "explanation": "Pueden bajar menores cruzando; precaución máxima."
+ },
+ {
+  "id": 249,
+  "topic": "transporte",
+  "question": "El transporte de animales en el coche debe hacerse…",
+  "options": [
+   "Sueltos en el asiento",
+   "Con sistema de retención o separador que no distraiga",
+   "En el maletero cerrado sin ventilación"
+  ],
+  "correct": 1,
+  "explanation": "Deben ir sujetos o separados para no interferir en la conducción."
+ },
+ {
+  "id": 250,
+  "topic": "transporte",
+  "question": "Al llevar un remolque, la distancia de seguridad debe…",
+  "options": [
+   "Mantenerse igual",
+   "Reducirse",
+   "Aumentarse, porque se frena peor"
+  ],
+  "correct": 2,
+  "explanation": "El conjunto pesa más y frena en más distancia."
+ },
+ {
+  "id": 251,
+  "topic": "transporte",
+  "question": "La matrícula del remolque ligero debe ser…",
+  "options": [
+   "La misma que la del vehículo tractor, además de su placa roja si procede",
+   "Ninguna",
+   "Solo la roja"
+  ],
+  "correct": 0,
+  "explanation": "Lleva la placa del tractor y, si es remolque con matrícula propia, también la roja."
+ },
+ {
+  "id": 252,
+  "topic": "transporte",
+  "question": "Antes de enganchar un remolque hay que comprobar…",
+  "options": [
+   "Solo el color",
+   "Enganche, cadena de seguridad, luces y presión de neumáticos",
+   "Nada"
+  ],
+  "correct": 1,
+  "explanation": "Comprobación completa del conjunto antes de salir."
+ },
+ {
+  "id": 253,
+  "topic": "transporte",
+  "question": "Transportar personas en un remolque o en la caja de una furgoneta…",
+  "options": [
+   "Solo con cinturón",
+   "Está permitido en trayectos cortos",
+   "Está prohibido"
+  ],
+  "correct": 2,
+  "explanation": "Las personas solo pueden viajar en los asientos autorizados."
+ },
+ {
+  "id": 254,
+  "topic": "transporte",
+  "question": "La masa máxima autorizada (MMA) de un vehículo es…",
+  "options": [
+   "El peso máximo con carga y ocupantes",
+   "El peso del remolque",
+   "Su peso en vacío"
+  ],
+  "correct": 0,
+  "explanation": "Es el límite total permitido en circulación."
+ },
+ {
+  "id": 255,
+  "topic": "transporte",
+  "question": "Sobrecargar el vehículo afecta a…",
+  "options": [
+   "Solo a la multa",
+   "Frenada, estabilidad y neumáticos",
+   "Nada si se va despacio"
+  ],
+  "correct": 1,
+  "explanation": "La sobrecarga compromete la seguridad de todo el conjunto."
+ },
+ {
+  "id": 256,
+  "topic": "transporte",
+  "question": "Las bicicletas en un portabicicletas trasero no deben tapar…",
+  "options": [
+   "Solo la matrícula",
+   "Nada importante",
+   "Luces ni matrícula; si tapan, hay que usar placa y luces supletorias"
+  ],
+  "correct": 2,
+  "explanation": "Si ocultan luces o placa, es obligatorio el conjunto supletorio."
+ },
+ {
+  "id": 257,
+  "topic": "transporte",
+  "question": "Un conductor de VMP (patinete eléctrico) debe tener al menos…",
+  "options": [
+   "15 años",
+   "18 años",
+   "12 años"
+  ],
+  "correct": 0,
+  "explanation": "Edad mínima de 15 años desde la reforma de 2026, con casco obligatorio."
+ },
+ {
+  "id": 258,
+  "topic": "transporte",
+  "question": "El casco en bicicleta es obligatorio para menores de 16 años…",
+  "options": [
+   "Solo en carretera",
+   "En todo tipo de vías",
+   "Solo de noche"
+  ],
+  "correct": 1,
+  "explanation": "Los menores de 16 lo llevan siempre; los adultos, en vías interurbanas."
+ },
+ {
+  "id": 259,
+  "topic": "transporte",
+  "question": "Un ciclista profesional (rider) en su jornada debe llevar…",
+  "options": [
+   "Nada especial",
+   "Solo casco",
+   "Casco y chaleco reflectante en todo momento"
+  ],
+  "correct": 2,
+  "explanation": "Desde 2026, casco y chaleco siempre para riders en bici, VMP, ciclomotor o moto."
+ },
+ {
+  "id": 260,
+  "topic": "transporte",
+  "question": "Los usuarios vulnerables de la vía son, entre otros…",
+  "options": [
+   "Peatones, ciclistas, motoristas y usuarios de VMP",
+   "Solo los niños",
+   "Solo los peatones"
+  ],
+  "correct": 0,
+  "explanation": "Definición incorporada al Reglamento en la reforma de 2026."
+ }
 ]

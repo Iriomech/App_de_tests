@@ -9,7 +9,7 @@ App web para preparar el examen teórico de conducir (permiso B, España), const
 - **Galería de señales**: 22 señales españolas dibujadas con SVG (prioridad, prohibición, obligación, peligro e indicación) en tarjetas que se giran para ver su significado.
 - **Repaso de fallos**: las preguntas falladas se guardan y vuelven a salir hasta acertarlas dos veces seguidas.
 - **Estadísticas e historial**: exámenes hechos, aprobados, media de fallos y últimos resultados.
-- Banco de **100 preguntas** con explicación, servidas desde el backend por API REST. El progreso se guarda en el `localStorage` del navegador.
+- Banco de **260 preguntas** con explicación, servidas desde el backend por API REST. El progreso se guarda en el `localStorage` del navegador.
 
 ## Cómo ejecutarla en local
 
