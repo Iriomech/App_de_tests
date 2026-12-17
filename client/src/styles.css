@@ -51,3 +51,29 @@ button:disabled { opacity: .45; cursor: not-allowed; }
   header h1 { font-size: 1.55rem; }
   .exam-head { flex-direction: column; gap: 4px; }
 }
+
+/* Galería de señales */
+.sign-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.sign-filters button.active { background: #2563eb; color: #fff; border-color: #2563eb; font-weight: 600; }
+.signs { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+.sign-card {
+  padding: 0; border: none; background: none; height: 230px;
+  perspective: 900px; text-align: center;
+}
+.sign-card:hover { border: none; }
+.sign-inner {
+  position: relative; display: block; width: 100%; height: 100%;
+  transform-style: preserve-3d; transition: transform .55s ease;
+}
+.sign-card.flipped .sign-inner { transform: rotateY(180deg); }
+.sign-face {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 16px;
+  background: #fff; border: 1px solid #e2e8f0; border-radius: 14px;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+}
+.sign-front svg { width: 120px; height: 120px; }
+.sign-front small { color: #5b6b7a; text-transform: uppercase; letter-spacing: .06em; font-size: .72rem; }
+.sign-back { transform: rotateY(180deg); background: #eff6ff; border-color: #bfdbfe; }
+.sign-back strong { font-size: 1.02rem; }
+.sign-back span { color: #334155; font-size: .92rem; line-height: 1.45; }

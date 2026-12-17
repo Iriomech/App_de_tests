@@ -20,8 +20,26 @@ const TOPIC_NAMES = {
   medioambiente: 'Medio ambiente y conducción eficiente',
 };
 
-const shuffle = (arr) => [...arr].sort(() => Math.random() - 0.5);
-const withoutAnswer = ({ correct, explanation, ...q }) => q;
+// Barajado Fisher-Yates (uniforme).
+const shuffle = (arr) => {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+
+// Cada opción viaja como { id, text }, donde id es su índice original en el
+// banco. Al servir la pregunta se baraja el orden, pero el id no cambia, así
+// la corrección compara ids y sigue siendo correcta sea cual sea el orden
+// mostrado. En el examen no se incluye ningún dato que revele la correcta.
+const withShuffledOptions = (q) => ({
+  id: q.id,
+  topic: q.topic,
+  question: q.question,
+  options: shuffle(q.options.map((text, id) => ({ id, text }))),
+});
 
 app.get('/api/topics', (req, res) => {
   const topics = Object.entries(TOPIC_NAMES).map(([id, name]) => ({
@@ -35,11 +53,17 @@ app.get('/api/topics', (req, res) => {
 app.get('/api/questions', (req, res) => {
   const { topic } = req.query;
   const list = topic ? questions.filter((q) => q.topic === topic) : questions;
-  res.json({ questions: shuffle(list) });
+  res.json({
+    questions: shuffle(list).map((q) => ({
+      ...withShuffledOptions(q),
+      correctId: q.correct,
+      explanation: q.explanation,
+    })),
+  });
 });
 
 app.get('/api/exam', (req, res) => {
-  const exam = shuffle(questions).slice(0, 30).map(withoutAnswer);
+  const exam = shuffle(questions).slice(0, 30).map(withShuffledOptions);
   res.json({ questions: exam, total: exam.length, maxErrors: 3, minutes: 30 });
 });
 
@@ -52,9 +76,9 @@ app.post('/api/exam/grade', (req, res) => {
       id: q.id,
       topic: q.topic,
       question: q.question,
-      options: q.options,
-      selected,
-      correct: q.correct,
+      options: q.options.map((text, id) => ({ id, text })),
+      selectedId: selected,
+      correctId: q.correct,
       explanation: q.explanation,
       isCorrect: selected === q.correct,
     };

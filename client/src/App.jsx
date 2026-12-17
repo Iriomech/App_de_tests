@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import Signals from './Signals.jsx';
 
 const STORAGE_KEY = 'teorico-progreso-v1';
 
@@ -92,6 +93,10 @@ export default function App() {
             🔁 Repasar mis fallos ({failedIds.length})
           </button>
 
+          <button className="big secondary" onClick={() => setView('senales')}>
+            🚸 Galería de señales
+          </button>
+
           {exams.length > 0 && (
             <>
               <h2>Últimos exámenes</h2>
@@ -131,6 +136,8 @@ export default function App() {
           recordAnswer={recordAnswer}
         />
       )}
+
+      {view === 'senales' && <Signals onExit={() => setView('inicio')} />}
 
       {view === 'repaso' && (
         <Practice
@@ -190,8 +197,8 @@ function Exam({ onExit, onFinish }) {
         {result.results.filter((r) => !r.isCorrect).map((r) => (
           <div key={r.id} className="card">
             <p><b>{r.question}</b></p>
-            <p>Tu respuesta: {r.selected >= 0 ? r.options[r.selected] : '(en blanco)'}</p>
-            <p className="ok">Correcta: {r.options[r.correct]}</p>
+            <p>Tu respuesta: {r.selectedId >= 0 ? r.options.find((o) => o.id === r.selectedId)?.text : '(en blanco)'}</p>
+            <p className="ok">Correcta: {r.options.find((o) => o.id === r.correctId)?.text}</p>
             <p className="explain">{r.explanation}</p>
           </div>
         ))}
@@ -227,11 +234,11 @@ function Exam({ onExit, onFinish }) {
         <p className="question">{q.question}</p>
         {q.options.map((opt, i) => (
           <button
-            key={i}
-            className={`option ${answers[q.id] === i ? 'selected' : ''}`}
-            onClick={() => setAnswers({ ...answers, [q.id]: i })}
+            key={opt.id}
+            className={`option ${answers[q.id] === opt.id ? 'selected' : ''}`}
+            onClick={() => setAnswers({ ...answers, [q.id]: opt.id })}
           >
-            {'ABC'[i]}. {opt}
+            {'ABC'[i]}. {opt.text}
           </button>
         ))}
       </div>
@@ -278,10 +285,10 @@ function Practice({ topic, onlyIds, topicName, onExit, recordAnswer }) {
   }
 
   const q = questions[current];
-  const choose = (i) => {
+  const choose = (optionId) => {
     if (selected !== null) return;
-    setSelected(i);
-    const isCorrect = i === q.correct;
+    setSelected(optionId);
+    const isCorrect = optionId === q.correctId;
     recordAnswer(q.id, isCorrect);
     setScore((s) => ({ ok: s.ok + (isCorrect ? 1 : 0), ko: s.ko + (isCorrect ? 0 : 1) }));
   };
@@ -295,19 +302,19 @@ function Practice({ topic, onlyIds, topicName, onExit, recordAnswer }) {
         {q.options.map((opt, i) => {
           let cls = 'option';
           if (selected !== null) {
-            if (i === q.correct) cls += ' correct';
-            else if (i === selected) cls += ' wrong';
+            if (opt.id === q.correctId) cls += ' correct';
+            else if (opt.id === selected) cls += ' wrong';
           }
           return (
-            <button key={i} className={cls} onClick={() => choose(i)}>
-              {'ABC'[i]}. {opt}
+            <button key={opt.id} className={cls} onClick={() => choose(opt.id)}>
+              {'ABC'[i]}. {opt.text}
             </button>
           );
         })}
         {selected !== null && (
           <>
-            <p className={selected === q.correct ? 'ok' : 'ko'}>
-              {selected === q.correct ? '✅ ¡Correcto!' : '❌ Incorrecto'}
+            <p className={selected === q.correctId ? 'ok' : 'ko'}>
+              {selected === q.correctId ? '✅ ¡Correcto!' : '❌ Incorrecto'}
             </p>
             <p className="explain">{q.explanation}</p>
             <button className="big" onClick={() => { setSelected(null); setCurrent(current + 1); }}>
